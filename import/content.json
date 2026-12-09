@@ -1,0 +1,504 @@
+{
+ "cantons": {
+  "fr": [
+   {
+    "slug": "bassa",
+    "order": 1,
+    "title": "Canton Bassa du Wouri",
+    "chief": "S.M. Mbodi Épée Gaston",
+    "chief_title": "Chef Supérieur · Président Exécutif du NGONDO 2026",
+    "badge": "Présidence 2026",
+    "stats": "23 | Villages\n75% | Du dépt. Wouri\n500 ans | Lien avec les Duala",
+    "image": "bassa-mbodi-epee-gaston.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Premiers occupants des berges du fleuve Wouri aux côtés des Bakoko, les Bassa du Wouri forment une importante communauté sociologique entourée des cantons Akwa, Déido, Bell, Bakoko et du département du Nkam. Le Canton Bassa est le plus vaste des six que compte le Wouri, s'étendant à cheval sur les arrondissements de Douala 3e et 5e. Jadis composé de 24 villages, il n'en compte plus aujourd'hui que 23, à la suite du rattachement volontaire des Banguè au Canton Bonambela (Akwa).</p>\n\n<p>Peuplé à l'origine de cultivateurs, de chasseurs et de pêcheurs, dynamiques et entreprenants, les Bassa partagent avec la communauté Duala un passé commun d'environ 500 ans. Le canton s'étend sur près de 75% de la superficie du département du Wouri et abrite aujourd'hui l'une des deux grandes zones industrielles de la capitale économique du Cameroun. C'est au XIXe siècle que l'administration coloniale y établit une chefferie supérieure, confiée à la famille régnante des Log Nyoug de Ndogbong. Se sont succédé à sa tête : Njoh Lembè (1919-1934), Moussongo Isaac (1935-1941), Mbody Conrad (1967-2003, seul chef élu de la lignée) puis Mbody Gaston depuis 2007 — aujourd'hui Président Exécutif du NGONDO.</p>"
+   },
+   {
+    "slug": "bele-bele",
+    "order": 2,
+    "title": "Canton Bèlè Bèlè",
+    "chief": "S.M. Paul Milord Mbappe Bwanga",
+    "chief_title": "Chef Supérieur du Canton Bèlè Bèlè",
+    "badge": "Vision KIEL'A NGONDO",
+    "stats": "Doo Makongo | Patriarche commun\nBonabéri | Ancien Hickory Town\nKIEL'A | Vision portée",
+    "image": "bele-bele-mbappe-bwanga.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>L'histoire du Canton Bèlè Bèlè est intimement liée à celle du Canton Njo Njo : les deux territoires naissent de la séparation de deux frères, fils d'un même père, Doo Makongo, patriarche du clan Duala établi sur le plateau Joss (l'actuel Bonanjo). Parmi ses enfants figuraient Njo (Priso), l'aîné, et Bèlè, son cadet préféré. Excédé par les brimades répétées de son frère aîné, Bèlè traversa le fleuve Wouri avec une partie de sa famille et ses serviteurs pour s'installer sur la rive droite, chez son beau-père Dissomè, dont il avait épousé la fille aînée.</p>\n\n<p>Ce territoire, occupé alors par des communautés Bassa et Bakoko (aujourd'hui les villages Bonamatoumbè et Sodiko), sera baptisé par les colons Hickory Town, puis Bonabéri — déformation de « Bona Bèlè ». Bien qu'éloigné, Bèlè restait cher au cœur de son père, qui lui demanda de lui succéder ; Bèlè envoya alors son propre fils, Bébé a Bèlè, régner à sa place sur Njo Njo — devenant ainsi le premier « King Bell » de l'ère moderne. De son côté, Bèlè bâtit sur la rive droite un vaste et solide clan, qui s'étend aujourd'hui jusqu'aux confins du département du Moungo. Si Njo Njo et Bèlè Bèlè forment deux cantons administrativement distincts, ils demeurent liés par une généalogie commune — et c'est de ce canton qu'est portée la vision « KIEL'A NGONDO », le Ngondo de demain, tournée vers la jeunesse.</p>"
+   },
+   {
+    "slug": "bonambela",
+    "order": 3,
+    "title": "Canton Bonambela (Akwa)",
+    "chief": "S.M. Dr Louis Din Dika Akwa",
+    "chief_title": "King Akwa · Chef Supérieur",
+    "badge": "L'Aigle royal",
+    "stats": "20 | Villages\n1884 | Traité germano-duala\nAigle | Emblème royal",
+    "image": "bonambela-din-dika-akwa.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Bonambela, c'est le royaume du légendaire King Dika Mpondo, l'un des signataires du traité germano-duala de 1884 — acte fondateur du Cameroun moderne — et aussi le canton de S.M. King Betote Dika, qui présida le Ngondo de 1946 à 1976. Ce vaste territoire de 20 villages se répartit en deux grandes entités : Mbela Mbengue au nord et Mbela Jedu au sud. « Mbela », en langue duala, signifie Aigle : c'est sous cet emblème, celui du roi des oiseaux qui s'élève plus haut que toute créature, que se décline le Canton Akwa.</p>\n\n<p>Mbela Mbengue regroupe les foyers de Bongongi et Dikolo, tandis que Mbela Jedu réunit les villages Bonewonda, Bonamouang, Bonamoussadi, Bonangang, Bangue, Bonabeyikè et Bonangando. Historiquement, Akwa — et particulièrement Mbela Mbengue — a abrité la majorité des structures commerciales de Douala : hôtels, grandes surfaces, quais du port, et le long du Boulevard Leclerc, les grandes maisons de négoce historiques (Woermann, Jai Hamit, John Holt, R.W. King, SCOA...). Porté sur le trône en 2023, Sa Majesté Dr Louis Din Dika Akwa, médecin de formation, succède à son père Charles David Din Dika Akwa III. Il a présidé dès septembre de la même année le tout premier Forum des Jeunes Élites du canton, portant une vision structurée autour de commissions dédiées à la diplomatie royale, aux finances, à l'éducation, à l'emploi et à la communication.</p>"
+   },
+   {
+    "slug": "njo-njo",
+    "order": 4,
+    "title": "Canton Njo Njo (Bell)",
+    "chief": "S.M. Jean-Yves Eboumbou Douala Manga Bell",
+    "chief_title": "King Bell · Chef Supérieur",
+    "badge": "Résistance historique",
+    "stats": "1914 | Pendaison de Rudolf Bell\n1905 | Construction de la Pagode\n8e | King Bell : René Douala Manga Bell",
+    "image": "njo-njo-douala-manga-bell.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Selon l'histoire des Duala, descendants d'Ewalé Mbédi, le patriarche Doo Makongo serait né entre 1697 et 1702 et régnait sur l'ensemble des territoires duala. De ses nombreux enfants, deux fils aux relations tendues : l'aîné Njoh Priso'a Doo et le cadet Bèlè ba Doo. Face à ce désaccord, Doo Makongo choisit pour lui succéder le fils de Bèlè, rebaptisé « Bebe Bell » — devenant ainsi le premier King Bell de l'ère moderne. Lui succédèrent Loba'a Bebe, Ndumbe'a Lobe, puis Rudolf Duala Manga Bell, dont le règne fut marqué par une farouche opposition à l'expropriation coloniale allemande des terres de Bonanjo — un combat qui lui coûta la vie : il fut pendu le 8 août 1914.</p>\n\n<p>Cette mort tragique laissa le trône vacant pendant plusieurs années. Alexandre Duala Manga Bell, fils de Rudolf, revint de France pour prendre les rênes, puis désigna à sa mort son neveu René Douala Manga Bell, 8e King Bell, qui régnera près de quarante ans jusqu'à sa disparition en 2012. Son fils, Jean-Yves Eboumbou Douala Manga Bell, lui succède. Partageant avec Akwa et Déido l'arrondissement de Douala 1er, le Canton Bell est aussi celui du quartier administratif de Douala, du port autonome — porte d'entrée du Cameroun — et de nombreux vestiges coloniaux : la Pagode royale construite en 1905 par August Manga Ndoumbe, l'arbre de la pendaison de Rudolf Bell sur le Plateau Joss, le monument du soldat inconnu, et les pierres tombales de plusieurs Kings Bell. C'est aussi un carrefour d'intégration sociale, avec sa populaire « cour arrière » New Bell.</p>"
+   },
+   {
+    "slug": "deido",
+    "order": 5,
+    "title": "Canton Deïdo",
+    "chief": "S.M. Ekwalla Essaka Frédéric James",
+    "chief_title": "Chef Supérieur du Canton Deïdo",
+    "badge": "Peuple de l'eau",
+    "stats": "5 | Lignages fondateurs\nEbele | Ancêtre fondateur\nDeido Match | Solidarité communautaire",
+    "image": "deido-ekwalla-essaka-frederic-james.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>L'origine des Deïdolais reste entourée de riches traditions orales, parfois contradictoires. Le récit le plus répandu situe leur ancêtre éponyme, Ebele, comme un homme d'origine Abo parti de son village natal à la recherche de sel et gagnant peu à peu la côte, laissant en chemin des groupes à Loum, Penja, Njombé et Mbanga. Arrivé chez les Duala, Ebele s'unit avec Jinge, puis eut d'autres épouses réparties dans deux foyers — celui de Jinge et celui de Moula. De leurs descendances naquirent les cinq grands lignages qui composent aujourd'hui le canton : Bonajinge, Bonamoudourou, Bonateki, Bonatene et Bonantone.</p>\n\n<p>Les Deïdolais se distinguent par un trait culturel marquant : chez eux, tous les rapports sociaux sont avant tout des rapports de parenté. Réputés peu rancuniers mais fiers, économes et attachés au savoir, ils cultivent un art de la solidarité communautaire incarné par le fameux « Deido Match », élan collectif pour venir en aide à l'un des leurs en difficulté. Le canton, historiquement rattaché puis émancipé de la tutelle d'Akwa autour du règne d'Epeye Ekuala Eyum, entretient un lien profond avec le fleuve Wouri qui borde son territoire. La tradition situe leur installation au lieu actuel autour de 1798.</p>"
+   },
+   {
+    "slug": "bonkeng-penja",
+    "order": 6,
+    "title": "Canton Bonkeng-Penja",
+    "chief": "S.M. Dissake Dieudonné",
+    "chief_title": "Chef Supérieur du Canton Bonkeng-Penja",
+    "badge": "Poivre de Penja IGP",
+    "stats": "3 | Communautés unies\nIGP | Poivre de Penja\nXXe s. | Terres du Mont Cameroun",
+    "image": "bonkeng-penja-dissake-dieudonne.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Le Canton Bonkeng-Penja couvre deux arrondissements, Njombé-Penja et Loum, bordé au sud par le Canton Balong (Mbanga), au nord par le Canton Manehas, à l'est par le village Bakossi et à l'ouest par le département du Nkam. Il est peuplé de trois communautés sociologiques — les Bonkeng, les Bafun et les Abo — réparties sur une mosaïque de villages, qui vivent depuis toujours en parfaite symbiose, renforcée par d'intenses mariages intercommunautaires : nombreux sont ceux qui, dans ce canton, ont du sang Bonkeng par leur père, Bafun par leur mère et Abo par leur grand-mère.</p>\n\n<p>Terre de rivières — dont la Kombé, peuplée de gros crocodiles — de montagnes (Mont Koupé) et de collines (Djoungo) productrices de pouzzolane pour l'industrie cimentière camerounaise, le canton bénéficie surtout de terres d'une exceptionnelle fertilité grâce aux laves volcaniques du Mont Cameroun. On y cultive café, cacao, ananas, bananes et agrumes, et de grandes structures agro-industrielles (PHP, SBM) y valorisent la production locale — dont le désormais célèbre Poivre de Penja, labellisé à l'international. Une chansonnette populaire jusque dans les années 1970 le résumait ainsi : « Macabo mé ndé Bonkeng Ahololo » — les plus gros macabos sont produits chez les Bonkeng.</p>"
+   },
+   {
+    "slug": "bodiman",
+    "order": 7,
+    "title": "Canton Bodiman",
+    "chief": "S.M. Ngalle Édouard",
+    "chief_title": "Chef Supérieur du Canton Bodiman",
+    "badge": "51 baobabs sacrés",
+    "stats": "51 | Baobabs sacrés\n18e s. | Sédentarisation\nKoro Mabuma | Forêt sacrée",
+    "image": "Canton Bodiman01.png",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Établis le long du fleuve Wouri-Nkam, dans la région du Littoral, les Bodiman appartiennent au grand groupe Sawa et s'expriment dans une langue proche de l'ewodi et du duala. Leur fondateur, Mbondo II Male, était surnommé « Dima » — la muraille marquant la fin du fleuve, empêchant quiconque d'aller plus loin — d'où le nom Bodiman, désignant ses fils et descendants. Après de multiples tribulations le long du Wouri, ce peuple se sédentarisa au 18e siècle sur le site qu'il occupe aujourd'hui, non sans heurts : à l'orée du 19e siècle, deux guerres successives les opposèrent aux Ewodi, premiers occupants des rives.</p>\n\n<p>C'est de ces conflits qu'est née la mythique forêt de Koro Mabuma, à Mandimba : une muraille de 51 baobabs sacrés plantés côte à côte, qui servait à la fois de poste de guet pour les sentinelles et de frontière infranchissable entre les deux communautés. Situé dans la vallée alluvionnaire du Nkam, en aval de Yabassi, le canton s'étend le long des deux rives du fleuve, de la chute de Ndokoko au confluent de la rivière Dibombè. Ses eaux poissonneuses et ses terres alluviales, propices à la pêche artisanale et à la culture du plantain, de l'igname et des agrumes, en font aujourd'hui un site autant économique que touristique et patrimonial.</p>"
+   },
+   {
+    "slug": "bakoko-wouri",
+    "order": 8,
+    "title": "Canton Bakoko Wouri",
+    "chief": "S.M. Nabil Songue Madiba",
+    "chief_title": "Chef Supérieur · 1er Vice-Président du NGONDO",
+    "badge": "1er Vice-Président 2026",
+    "stats": "16e s. | Arrivée sur le Wouri\nJapoma | Stade omnisport\n1er VP | Bureau du Ngondo 2026",
+    "image": "bakoko-wouri-songue-madiba-erick-jamil.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Situé à la sortie nord de Douala, le Canton Bakoko Wouri — aussi appelé canton Mittin N'zangwa — est constitué de sept villages dirigés par des chefs traditionnels de 3e degré. Son ancêtre éponyme, Ngahe, fils de Pam et petit-fils de Mpoo, aurait conduit une partie du clan Bakoko depuis le site sacré de Ngog Lituba jusqu'aux berges du Wouri vers la fin du 16e siècle, lors de la grande migration-dispersion des fils Mpoo.</p>\n\n<p>Peuple longtemps discret, attaché au secret de son culte ancestral — celui des Bissima, divinités de l'eau, et des Bilenba — certains lignages Bakoko choisirent de s'installer plus loin, en remontant le Wouri par la crique de la rivière Mupè jusqu'aux abords de la Dibamba. C'est ainsi que Poman, fils de Tue, fonda ce qui deviendra Japoma (« Ya Poman », ceux de Poman) — aujourd'hui site du stade omnisport de Japoma, fleuron des infrastructures sportives camerounaises. Pêcheurs et agriculteurs depuis la nuit des temps, les habitants du canton ont vu leurs activités évoluer avec le développement socio-économique de la région, qui abrite aussi la léproserie de la Dibamba et un important pôle hospitalier et énergétique.</p>"
+   },
+   {
+    "slug": "wouri-bwele",
+    "order": 9,
+    "title": "Canton Wouri Bwélé",
+    "chief": "S.M. Edimo Alexandre Martin",
+    "chief_title": "Chef Supérieur du Canton Wouri Bwélé",
+    "badge": "Étape Caravane 2026",
+    "stats": "237 km² | Superficie\n16 | Villages\n28 juin | Étape Caravane 2026",
+    "image": "wouri-bwele-edimo-alexandre-martin.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Bénéficiant à la fois d'une aire fluviale et continentale, le Canton Wouri Bwélé compte une dizaine de villages de part et d'autre du fleuve Wouri, sa mamelle nourricière et son principal axe de communication. Sur 237 km², aux confins de l'arrondissement de Douala 5e, le canton est bordé par le village Bonangando au sud, Ngombe (canton Bassa) au nord, le canton Wouri Bosua à l'ouest, les cantons Abo Nord et Abo Sud au sud-ouest, et le canton Bakoko de Dibombari à l'est.</p>\n\n<p>Véritable laboratoire du vivre-ensemble, le canton se distingue par une forte imbrication de populations autochtones et allogènes, et un tissu infrastructurel éducatif et sanitaire précocement développé grâce à l'implantation de missions protestantes. Ses seize villages, reliés par de forts liens filiaux, se répartissent entre rive fluviale et rive continentale. Le 28 juin 2026, ce canton a accueilli une étape mémorable de la Caravane NGONDO 2026, marquée par une intense ferveur populaire autour du thème de l'année : « L'Anticipation et la Vigilance ».</p>"
+   },
+   {
+    "slug": "wouri-bosua",
+    "order": 10,
+    "title": "Canton Wouri Bosua",
+    "chief": "S.M. Chef Supérieur du Wouri Bosua",
+    "chief_title": "Chef Supérieur du Canton Wouri Bosua",
+    "badge": "Maîtres du fleuve",
+    "stats": "108 km² | Superficie\n8 | Villages\nMiengu | Esprits de l'eau",
+    "image": "Image14.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Le long du fleuve Nkam, qui se jette dans le Wouri, on recense quatre cantons — dont le groupement Wouri Bosua, situé dans l'arrondissement de Yabassi, département du Nkam. Réputé peuple de l'eau par excellence, ses fils sont traditionnellement sollicités par d'autres cantons pour renforcer leurs équipages lors des grandes courses de pirogues du Ngondo — avec un tel succès que la tradition orale les dit en communion particulière avec les Miengu, les esprits de l'eau, ce qui expliquerait leur exceptionnelle aisance sur le fleuve.</p>\n\n<p>Regroupé en trois grandes familles et huit villages — Bonandolo, Bossoua Ba Mbengue, Dène, Bonakoulé, Bonamakita, Bonalambo, Boneko et Bonambassi — le canton s'étend sur 108 km² et compte environ 7 000 habitants, vivant principalement de pêche et d'agriculture (manioc, banane plantain, igname, piment). Des projets de pisciculture et d'adduction d'eau potable y sont en plein développement. Le grand baobab du canton, qui servait d'arbre à palabre et de sanctuaire mystico-traditionnel, est tombé il y a une vingtaine d'années ; un foyer culturel doit être bâti sur le site, où un jeune plant a déjà été replanté pour en perpétuer le caractère sacré.</p>"
+   },
+   {
+    "slug": "bakoko-moungo",
+    "order": 11,
+    "title": "Canton Bakoko-Moungo",
+    "chief": "S.M. Essawe Njocke Maurice",
+    "chief_title": "Chef Supérieur · 2e Vice-Président du NGONDO",
+    "badge": "Justice ancestrale",
+    "stats": "1885 | Avant contact allemand\nMpah Sem | Figure de justice\n2e VP | Bureau du Ngondo 2026",
+    "image": "Canton Bakoko-Moungo01.png",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Bien avant son premier contact avec les Allemands en 1885, la communauté Bakoko-Moungo disposait déjà d'une organisation sociale structurée, avec une figure reconnue comme Chef de canton — un statut né de la nécessité d'un représentant Bakoko-Moungo aux réunions des dirigeants Sawa à Douala, à l'époque de Bèlè ba Doo et Ngando Akwa. Pour protéger leur fils aîné Mijang du risque d'être livré aux marchands d'esclaves par les chefs Douala, les Bakoko y envoyèrent plutôt Bea Mbon, qui devint ainsi leur premier Chef Supérieur.</p>\n\n<p>Son fils et successeur, Nkombe Bea, se révéla despotique — allant jusqu'à confisquer les biens funéraires des défunts avant leurs obsèques. C'est l'intrépide Mpah Sem, venu défendre sa sœur Ngo Time spoliée, qui mena la révolte : il captura le chef Nkombe Bea et, devant l'assemblée du peuple réunie au son du tam-tam, obtint sa destitution symbolique par la remise du chasse-mouche du pouvoir, prononçant les mots « prends la chefferie, je ne suis plus chef ». Mpah Sem devint alors Chef Supérieur des Bakoko-Moungo. La chefferie s'est depuis transmise à travers plusieurs générations — Moukoko, Diboume di Toto, Toto Essane Conrad, Essawe Moukoke, Benga Diboume — jusqu'à l'actuel Chef Supérieur, Sa Majesté Essawe Njocke Maurice, également désigné 2ᵉ Vice-Président du NGONDO lors de l'Assemblée Générale du 7 mars 2026.</p>"
+   },
+   {
+    "slug": "malimba",
+    "order": 12,
+    "title": "Canton Malimba",
+    "chief": "S.M. Me Matanda Eugène Jacques",
+    "chief_title": "Chef Supérieur du Canton Malimba (Edéa)",
+    "badge": "Behona — spécialité",
+    "stats": "4 | Familles fondatrices\n1892 | Guerre germano-malimba\nBehona | Spécialité culinaire",
+    "image": "malimba-matanda-eugene-jacques.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Le Canton Malimba tel qu'il apparaît aujourd'hui est l'héritier d'une grande communauté territoriale qui a traversé bien des épreuves — glorieuse en commerce et en économie durant la période précoloniale, notamment lors de la guerre germano-malimba de 1892, menée par des figures comme Moukoko Manyanye et Éboué Etongo. Depuis le milieu du 20e siècle, le territoire, alors dirigé par S.M. Ngombe Dikanda (également premier maire d'Edéa), s'étendait en un seul espace continu de l'embouchure de la Sanaga jusqu'à Edéa, couvrant Mouanko et Dizangue.</p>\n\n<p>La création des arrondissements de Mouanko puis Dizangue a divisé ce vaste territoire en deux cantons distincts : Malimba Edéa, aujourd'hui dirigé par S.M. Me Matanda Eugène Jacques — seul représentant Malimba siégeant officiellement au Ngondo — et Malimba Océan, dans l'arrondissement de Mouanko, actuellement conduit par S.M. Nanga III Symphorien. Les quatre grandes familles fondatrices — Bongo, Mulimbe Mbengue, Mulimbe Jedu et Mulongo — s'y retrouvent toutes. Une spécialité culinaire et culturelle exclusive unit les Malimba : la pêche et la consommation des palourdes, appelées behona en malimba, besona en duala, ou encore bisonda en bakoko/bassa — un emblème gastronomique autant qu'identitaire.</p>"
+   },
+   {
+    "slug": "elong",
+    "order": 13,
+    "title": "Canton Élong",
+    "chief": "S.M. Éhodé Mbébi Michel",
+    "chief_title": "Chef Supérieur du Canton Élong",
+    "badge": "Tradition Sawa",
+    "stats": "1982 | Chefferie supérieure\n9 | Villages\n~3000 | Habitants",
+    "image": "elong-ehode-mbebi-michel.jpg",
+    "content": "<h2>Aux origines du canton</h2>\n\n<p>Érigé en chefferie supérieure du 2e degré par l'Arrêté n°16 du 19 janvier 1982, le Canton Élong appartient au grand groupe Sawa, plus précisément au sous-groupe Bakundu et au clan Mbo. Situé dans l'arrondissement de Mélong (qui lui doit son nom), département du Moungo, il tire son nom d'Élong — l'un des treize fils de Ngo, dit « Elung Ngoeh ». Partis du Congo lors des grandes migrations bantoues entre la fin du 16e et le début du 17e siècle, ses ancêtres atteignirent le golfe de Guinée puis, laissant leurs cousins Duala dans l'estuaire, poursuivirent leur route jusqu'au pied du Mont Cameroun avant de se disperser sous l'effet des éruptions volcaniques.</p>\n\n<p>Le canton, mitoyen du Canton Mbo dont il partage l'ascendance commune, a pour siège le village de Mouanguel et compte neuf villages : Nninong, Mboassoum, Ndoko, Ekolbouni, Mouanguel, Elimbo, Nzobi, Moangwekan et Ediengo — comme en atteste son blason officiel. Son Chef Supérieur actuel, Sa Majesté Éhodé Mbébi Michel, conduit une communauté résiliente d'environ 3 000 âmes, historiquement tournée vers la chasse et la cueillette, aujourd'hui attachée à la culture du café robusta sur les terres volcaniques fertiles du Mont Manengouba. Récemment intégré au Ngondo conformément aux statuts de l'institution, le peuple Élong y a trouvé un espace d'appartenance à la grande fraternité Sawa — une région par ailleurs riche en sites touristiques, des lacs Manengouba aux chutes d'Ekom.</p>"
+   }
+  ],
+  "en": [
+   {
+    "slug": "bassa",
+    "order": 1,
+    "title": "Bassa du Wouri Canton",
+    "chief": "H.M. Mbodi Épée Gaston",
+    "chief_title": "Superior Chief · Executive President of NGONDO 2026",
+    "badge": "2026 Presidency",
+    "stats": "23 | Villages\n75% | Of Wouri dept.\n500 yrs | Ties with the Duala",
+    "image": "bassa-mbodi-epee-gaston.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>First settlers of the banks of the Wouri River alongside the Bakoko, the Bassa du Wouri form an important sociological community bordered by the Akwa, Déido, Bell and Bakoko cantons, as well as the Nkam department. Bassa Canton is the largest of the six that make up the Wouri, straddling the Douala 3rd and 5th districts. Once made up of 24 villages, it now counts only 23, after the Banguè voluntarily joined Bonambela (Akwa) Canton.</p>\n\n<p>Originally a people of farmers, hunters and fishermen — dynamic, enterprising and courageous — the Bassa share a common history of around 500 years with the Duala community. The canton covers nearly 75% of the surface area of the Wouri department and today hosts one of the two major industrial zones of Cameroon's economic capital. It was in the 19th century that the colonial administration established a Superior Chieftaincy here, entrusted to the ruling family of the Log Nyoug of Ndogbong. Successive chiefs included Njoh Lembè (1919-1934), Moussongo Isaac (1935-1941), Mbody Conrad (1967-2003, the only elected chief in the lineage) and Mbody Gaston since 2007 — today Executive President of the NGONDO.</p>"
+   },
+   {
+    "slug": "bele-bele",
+    "order": 2,
+    "title": "Bèlè Bèlè Canton",
+    "chief": "H.M. Paul Milord Mbappe Bwanga",
+    "chief_title": "Superior Chief of Bèlè Bèlè Canton",
+    "badge": "KIEL'A NGONDO Vision",
+    "stats": "Doo Makongo | Shared patriarch\nBonabéri | Former Hickory Town\nKIEL'A | Vision carried forward",
+    "image": "bele-bele-mbappe-bwanga.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>The history of Bèlè Bèlè Canton is intimately linked to that of Njo Njo Canton: both territories were born from the separation of two brothers, sons of the same father, Doo Makongo, patriarch of the Duala clan settled on the Joss plateau (present-day Bonanjo). Among his children were Njo (Priso), the eldest, and Bèlè, his favoured younger son. Worn down by his elder brother's repeated mistreatment, Bèlè crossed the Wouri River with part of his family and servants to settle on the right bank, at the home of his father-in-law Dissomè, whose eldest daughter he had married.</p>\n\n<p>This territory, then occupied by Bassa and Bakoko communities (today the villages of Bonamatoumbè and Sodiko), was named Hickory Town by the colonists, then later Bonabéri — a French deformation of &quot;Bona Bèlè&quot;. Though far away, Bèlè remained dear to his father's heart, who asked him to succeed him; Bèlè instead sent his own son, Bébé a Bèlè, to reign in his place over Njo Njo — thus becoming the first &quot;King Bell&quot; of the modern era. Meanwhile, Bèlè built a vast and solid clan on the right bank, which today extends to the edge of the Moungo department. While Njo Njo and Bèlè Bèlè are now two administratively distinct cantons, they remain linked by a shared genealogy — and it is from this canton that the &quot;KIEL'A NGONDO&quot; vision, the Ngondo of tomorrow, focused on youth, is carried forward.</p>"
+   },
+   {
+    "slug": "bonambela",
+    "order": 3,
+    "title": "Bonambela (Akwa) Canton",
+    "chief": "H.M. Dr Louis Din Dika Akwa",
+    "chief_title": "King Akwa · Superior Chief",
+    "badge": "The Royal Eagle",
+    "stats": "20 | Villages\n1884 | Germano-Duala treaty\nEagle | Royal emblem",
+    "image": "bonambela-din-dika-akwa.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>Bonambela is the kingdom of the legendary King Dika Mpondo, one of the signatories of the 1884 Germano-Duala treaty — the founding act of modern Cameroon — and also the canton of H.M. King Betote Dika, who presided over the Ngondo from 1946 to 1976. This vast territory of 20 villages is divided into two large entities: Mbela Mbengue in the north and Mbela Jedu in the south. &quot;Mbela&quot;, in the Duala language, means Eagle: it is under this emblem, that of the king of birds who soars higher than any other creature, that Akwa Canton is defined.</p>\n\n<p>Mbela Mbengue brings together the settlements of Bongongi and Dikolo, while Mbela Jedu unites the villages of Bonewonda, Bonamouang, Bonamoussadi, Bonangang, Bangue, Bonabeyikè and Bonangando. Historically, Akwa — and Mbela Mbengue in particular — has hosted most of Douala's commercial structures: hotels, shopping centres, port quays, and along Boulevard Leclerc, the great historic trading houses (Woermann, Jai Hamit, John Holt, R.W. King, SCOA...). Enthroned in 2023, His Majesty Dr Louis Din Dika Akwa, a physician by training, succeeds his father Charles David Din Dika Akwa III. That same September, he presided over the very first Forum of Young Elites of the canton, sharing a vision structured around commissions dedicated to royal diplomacy, finance, education and employment, and marketing and communication.</p>"
+   },
+   {
+    "slug": "njo-njo",
+    "order": 4,
+    "title": "Njo Njo (Bell) Canton",
+    "chief": "H.M. Jean-Yves Eboumbou Douala Manga Bell",
+    "chief_title": "King Bell · Superior Chief",
+    "badge": "Historic Resistance",
+    "stats": "1914 | Hanging of Rudolf Bell\n1905 | Pagoda built\n8th | King Bell: René Douala Manga Bell",
+    "image": "njo-njo-douala-manga-bell.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>According to the history of the Duala, descendants of Ewalé Mbédi, patriarch Doo Makongo was born between 1697 and 1702 and ruled over all Duala territories. Among his many children were two sons whose relationship was strained: the eldest, Njoh Priso'a Doo, and the younger, Bèlè ba Doo. Faced with this rift, Doo Makongo chose Bèlè's son to succeed him, renamed &quot;Bebe Bell&quot; — thus becoming the first King Bell of the modern era. He was followed by Loba'a Bebe, Ndumbe'a Lobe, and then Rudolf Duala Manga Bell, whose reign was marked by fierce opposition to the colonial German expropriation of the Bonanjo lands — a fight that cost him his life: he was hanged on 8 August 1914.</p>\n\n<p>This tragic death left the throne vacant for several years. Alexandre Duala Manga Bell, Rudolf's son, returned from France to take up the reins, and on his death designated his nephew René Douala Manga Bell as successor — the 8th King Bell — who reigned for nearly forty years until his passing in 2012. His son, Jean-Yves Eboumbou Douala Manga Bell, succeeded him. Sharing the Douala 1st district with Akwa and Déido, Bell Canton is also home to Douala's administrative quarter, the autonomous port — Cameroon's gateway — and numerous colonial-era landmarks: the Royal Pagoda built in 1905 by August Manga Ndoumbe, the tree on Joss Plateau where Rudolf Bell was hanged, the Unknown Soldier monument, and the gravestones of several Kings Bell. It is also a hub of social integration, with its well-known &quot;back yard&quot;, New Bell.</p>"
+   },
+   {
+    "slug": "deido",
+    "order": 5,
+    "title": "Déido Canton",
+    "chief": "H.M. Ekwalla Essaka Frédéric James",
+    "chief_title": "Superior Chief of Déido Canton",
+    "badge": "People of the Water",
+    "stats": "5 | Founding lineages\nEbele | Founding ancestor\nDeido Match | Community solidarity",
+    "image": "deido-ekwalla-essaka-frederic-james.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>The origin of the Déido people remains surrounded by rich, sometimes contradictory oral traditions. The most widespread account places their eponymous ancestor, Ebele, as a man of Abo origin who left his native village in search of salt and gradually made his way to the coast, leaving groups behind at Loum, Penja, Njombé and Mbanga. Once among the Duala, Ebele married Jinge, then took further wives split between two households — Jinge's and Moula's. From their descendants emerged the five great lineages that make up today's canton: Bonajinge, Bonamoudourou, Bonateki, Bonatene and Bonantone.</p>\n\n<p>The Déido people are marked by a distinctive cultural trait: among them, all social relationships are first and foremost kinship relationships. Known for being unresentful yet proud, thrifty and devoted to knowledge, they cultivate a spirit of community solidarity embodied in the famous &quot;Deido Match&quot; — a collective effort to support any member of the community in difficulty. The canton, historically under and later freed from Akwa's tutelage around the reign of Epeye Ekuala Eyum, maintains a deep bond with the Wouri River bordering its territory. Tradition places their settlement in the current location around 1798.</p>"
+   },
+   {
+    "slug": "bonkeng-penja",
+    "order": 6,
+    "title": "Bonkeng-Penja Canton",
+    "chief": "H.M. Dissake Dieudonné",
+    "chief_title": "Superior Chief of Bonkeng-Penja Canton",
+    "badge": "PGI Penja Pepper",
+    "stats": "3 | Communities united\nPGI | Penja Pepper\nVolcanic | Mount Cameroon soil",
+    "image": "bonkeng-penja-dissake-dieudonne.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>Bonkeng-Penja Canton spans two districts, Njombé-Penja and Loum, bordered to the south by Balong Canton (Mbanga), to the north by Manehas Canton, to the east by the village of Bakossi and to the west by the Nkam department. It is home to three sociological communities — the Bonkeng, the Bafun and the Abo — spread across a mosaic of villages, who have lived in perfect symbiosis since time immemorial, reinforced by extensive intercommunity marriage: many in this canton have Bonkeng blood through their father, Bafun through their mother, and Abo through their grandmother.</p>\n\n<p>A land of rivers — including the Kombé, home to large crocodiles — mountains (Mount Koupé) and hills (Djoungo) that produce pozzolana for Cameroon's cement industry, the canton especially benefits from exceptionally fertile land thanks to volcanic lava from Mount Cameroon. Coffee, cocoa, pineapple, bananas and various citrus fruits are grown here, and major agro-industrial operations (PHP, SBM) add value to local production — including the now-famous Penja Pepper, internationally certified. A popular ditty sung until the 1970s summed it up: &quot;Macabo mé ndé Bonkeng Ahololo&quot; — the biggest macabo tubers are grown among the Bonkeng.</p>"
+   },
+   {
+    "slug": "bodiman",
+    "order": 7,
+    "title": "Bodiman Canton",
+    "chief": "H.M. Ngalle Édouard",
+    "chief_title": "Superior Chief of Bodiman Canton",
+    "badge": "51 Sacred Baobabs",
+    "stats": "51 | Sacred baobabs\n18th c. | Settlement\nKoro Mabuma | Sacred forest",
+    "image": "Canton Bodiman01.png",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>Settled along the Wouri-Nkam River in Cameroon's Littoral region, the Bodiman belong to the wider Sawa group and speak a language close to Ewodi and Duala. Their founder, Mbondo II Male, was nicknamed &quot;Dima&quot; — the wall marking the end of the river, preventing anyone from going further — hence the name Bodiman, designating his sons and descendants. After many trials and tribulations along the Wouri, this people settled permanently in the 18th century on the site it occupies today, not without conflict: at the dawn of the 19th century, two successive wars pitted them against the Ewodi, the first occupants of the riverbanks.</p>\n\n<p>It was from these conflicts that the mythical forest of Koro Mabuma was born, at Mandimba: a wall of 51 sacred baobabs planted side by side, which served both as a sentry post and as an impassable border between the two communities. Located in the alluvial valley of the Nkam, downstream from Yabassi, the canton stretches along both banks of the river, from the Ndokoko falls to the confluence of the Dibombè River. Its fish-rich waters and fertile alluvial soils, suited to artisanal fishing and the cultivation of plantain, yam and citrus, make it today as much an economic site as a touristic and heritage one.</p>"
+   },
+   {
+    "slug": "bakoko-wouri",
+    "order": 8,
+    "title": "Bakoko Wouri Canton",
+    "chief": "H.M. Nabil Songue Madiba",
+    "chief_title": "Superior Chief · 1st Vice-President of NGONDO",
+    "badge": "1st Vice-President 2026",
+    "stats": "16th c. | Arrival on the Wouri\nJapoma | Multi-sports stadium\n1st VP | 2026 Ngondo Bureau",
+    "image": "bakoko-wouri-songue-madiba-erick-jamil.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>Located at the northern edge of Douala, Bakoko Wouri Canton — also known as Mittin N'zangwa Canton — consists of seven villages led by 3rd-degree traditional chiefs. Its eponymous ancestor, Ngahe, son of Pam and grandson of Mpoo, is said to have led part of the Bakoko clan from the sacred site of Ngog Lituba to the banks of the Wouri towards the end of the 16th century, during the great migration-dispersion of the sons of Mpoo.</p>\n\n<p>A traditionally discreet people, devoted to the secrecy of their ancestral worship — that of the Bissima, water deities, and the Bilenba — some Bakoko lineages chose to settle further away, moving up the Wouri via the Mupè creek towards the Dibamba. It was thus that Poman, son of Tue, founded what would become Japoma (&quot;Ya Poman&quot;, those of Poman) — today home to the Japoma multi-sports stadium, a flagship of Cameroonian sporting infrastructure. Fishermen and farmers since time immemorial, the people of the canton have seen their activities evolve alongside the region's socio-economic development, which also hosts the Dibamba leprosarium and a major hospital and energy hub.</p>"
+   },
+   {
+    "slug": "wouri-bwele",
+    "order": 9,
+    "title": "Wouri Bwélé Canton",
+    "chief": "H.M. Edimo Alexandre Martin",
+    "chief_title": "Superior Chief of Wouri Bwélé Canton",
+    "badge": "2026 Caravan Stop",
+    "stats": "237 km² | Area\n16 | Villages\n28 June | 2026 Caravan stop",
+    "image": "wouri-bwele-edimo-alexandre-martin.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>Benefiting from both a riverine and an inland area, Wouri Bwélé Canton counts around ten villages on both sides of the Wouri River, its nourishing source and main communication route. Covering 237 km² at the edge of the Douala 5th district, the canton is bordered by the village of Bonangando to the south, Ngombe (Bassa canton) to the north, Wouri Bosua Canton to the west, Abo Nord and Abo Sud cantons to the south-west, and the Bakoko canton of Dibombari to the east.</p>\n\n<p>A true laboratory of coexistence, the canton stands out for its strong blend of native and newcomer populations, and an educational and healthcare infrastructure developed early thanks to the establishment of Protestant missions. Its sixteen villages, connected by strong family ties, are spread between riverine and inland areas. On 28 June 2026, this canton hosted a memorable leg of the NGONDO 2026 Caravan, marked by intense popular enthusiasm around the year's theme: &quot;Anticipation and Vigilance&quot;.</p>"
+   },
+   {
+    "slug": "wouri-bosua",
+    "order": 10,
+    "title": "Wouri Bosua Canton",
+    "chief": "H.M. Superior Chief of Wouri Bosua",
+    "chief_title": "Superior Chief of Wouri Bosua Canton",
+    "badge": "Masters of the River",
+    "stats": "108 km² | Area\n8 | Villages\nMiengu | Water spirits",
+    "image": "Image14.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>Along the Nkam River, which flows into the Wouri, four cantons can be found — among them the Wouri Bosua grouping, located in the Yabassi district, Nkam department. Renowned as a people of the water par excellence, its sons are traditionally called upon by other cantons to strengthen their crews during the great pirogue races of the Ngondo — with such success that oral tradition holds them to be in special communion with the Miengu, the water spirits, said to explain their exceptional ease upon the river.</p>\n\n<p>Organised into three large families and eight villages — Bonandolo, Bossoua Ba Mbengue, Dène, Bonakoulé, Bonamakita, Bonalambo, Boneko and Bonambassi — the canton covers 108 km² and counts around 7,000 inhabitants, living mainly from fishing and farming (cassava, plantain, yam, chili pepper). Fish-farming and drinking-water supply projects are currently under development. The canton's great baobab, once a palaver tree and site of mystical-traditional worship, fell around twenty years ago; a cultural centre is to be built on the site, where a young baobab has already been replanted to preserve its sacred character.</p>"
+   },
+   {
+    "slug": "bakoko-moungo",
+    "order": 11,
+    "title": "Bakoko-Moungo Canton",
+    "chief": "H.M. Essawe Njocke Maurice",
+    "chief_title": "Superior Chief · 2nd Vice-President of NGONDO",
+    "badge": "Ancestral Justice",
+    "stats": "1885 | Before German contact\nMpah Sem | Figure of justice\n2nd VP | 2026 Ngondo Bureau",
+    "image": "Canton Bakoko-Moungo01.png",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>Well before its first contact with the Germans in 1885, the Bakoko-Moungo community already had a structured social organisation, with a figure recognised as canton Chief — a status born of the need for a Bakoko-Moungo representative at meetings of Sawa leaders in Douala, in the time of Bèlè ba Doo and Ngando Akwa. To protect their eldest son Mijang from the risk of being handed over to slave traders by the Douala chiefs, the Bakoko instead sent Bea Mbon, who thus became their first Superior Chief.</p>\n\n<p>His son and successor, Nkombe Bea, proved despotic — going so far as to confiscate the funerary belongings of the deceased before their burials. It was the fearless Mpah Sem, coming to defend his wronged sister Ngo Time, who led the revolt: he captured Chief Nkombe Bea and, before the assembled people gathered to the sound of the tam-tam, secured his symbolic removal through the handover of the chieftaincy's fly-whisk, uttering the words &quot;take the chieftaincy, I am chief no more&quot;. Mpah Sem thus became Superior Chief of the Bakoko-Moungo. The chieftaincy has since passed through several generations — Moukoko, Diboume di Toto, Toto Essane Conrad, Essawe Moukoke, Benga Diboume — down to the current Superior Chief, His Majesty Essawe Njocke Maurice, also appointed 2nd Vice-President of the NGONDO at the General Assembly of 7 March 2026.</p>"
+   },
+   {
+    "slug": "malimba",
+    "order": 12,
+    "title": "Malimba Canton",
+    "chief": "H.M. Me Matanda Eugène Jacques",
+    "chief_title": "Superior Chief of Malimba (Edéa) Canton",
+    "badge": "Behona — Local Specialty",
+    "stats": "4 | Founding families\n1892 | Germano-Malimba war\nBehona | Culinary specialty",
+    "image": "malimba-matanda-eugene-jacques.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>Malimba Canton as it stands today is the heir to a great territorial community that endured many trials — glorious in trade and economy during the pre-colonial period, notably during the 1892 Germano-Malimba war, led by figures such as Moukoko Manyanye and Éboué Etongo. From the mid-20th century, the territory, then led by H.M. Ngombe Dikanda (also Edéa's first mayor), formed a single continuous space from the mouth of the Sanaga to the present-day town of Edéa, covering Mouanko and Dizangue.</p>\n\n<p>The creation of the Mouanko and later Dizangue districts split this vast territory into two distinct cantons: Malimba Edéa, today led by H.M. Me Matanda Eugène Jacques — the sole Malimba representative officially seated at the Ngondo — and Malimba Océan, in the Mouanko district, currently led by H.M. Nanga III Symphorien. The four great founding families — Bongo, Mulimbe Mbengue, Mulimbe Jedu and Mulongo — are all represented. A unique culinary and cultural trait unites the Malimba: the fishing and consumption of clams, known as behona in Malimba, besona in Duala, or bisonda in Bakoko/Bassa — a gastronomic emblem as much as an identity marker.</p>"
+   },
+   {
+    "slug": "elong",
+    "order": 13,
+    "title": "Élong Canton",
+    "chief": "H.M. Éhodé Mbébi Michel",
+    "chief_title": "Superior Chief of Élong Canton",
+    "badge": "Sawa Tradition",
+    "stats": "1982 | Superior Chieftaincy\n9 | Villages\n~3,000 | Inhabitants",
+    "image": "elong-ehode-mbebi-michel.jpg",
+    "content": "<h2>Origins of the Canton</h2>\n\n<p>Elevated to a 2nd-degree Superior Chieftaincy by Decree No. 16 of 19 January 1982, Élong Canton belongs to the wider Sawa group, more specifically to the Bakundu sub-group and the Mbo clan. Located in the Mélong district (which takes its name from it), Moungo department, Littoral region, it takes its name from Élong — one of the thirteen sons of Ngo, known as &quot;Elung Ngoeh&quot;. Having left the Congo during the great Bantu migrations between the late 16th and early 17th centuries, its ancestors reached the Gulf of Guinea, then, leaving their Duala cousins in the estuary, continued their journey to the foot of Mount Cameroon before scattering under the effect of volcanic eruptions.</p>\n\n<p>The canton, neighbouring Mbo Canton with which it shares a common ancestry, is seated at the village of Mouanguel and comprises nine villages: Nninong, Mboassoum, Ndoko, Ekolbouni, Mouanguel, Elimbo, Nzobi, Moangwekan and Ediengo — as shown on its official coat of arms. Its current Superior Chief, His Majesty Éhodé Mbébi Michel, leads a resilient community of around 3,000 people, historically drawn to hunting and gathering, today devoted to growing robusta coffee on the fertile volcanic soils of Mount Manengouba. Recently admitted into the Ngondo in accordance with the institution's statutes, the Élong people have found here a place of belonging within the great Sawa brotherhood — a region otherwise rich in tourist sites, from Lake Manengouba to the Ekom Falls.</p>"
+   }
+  ]
+ },
+ "pages": {
+  "apropos": {
+   "fr": {
+    "hero": {
+     "title": "Le NGONDO",
+     "kicker": "Présentation & Histoire",
+     "lead": "",
+     "image": "foule-wouri.jpg"
+    },
+    "content": "<h2>La plus grande fête rituelle Sawa</h2>\n\n<p>Le Ngondo est la plus grande fête rituelle, mystique et culturelle des peuples côtiers, dits Sawa, du Cameroun. Célébré chaque année à Douala, cet événement séculaire matérialise l'unité identitaire de ces communautés et scelle le lien sacré entre les vivants, les ancêtres et les divinités aquatiques.</p>\n\n<p>En reconnaissance de sa valeur culturelle exceptionnelle, le Ngondo est officiellement inscrit au <strong>Patrimoine Culturel Immatériel de l'Humanité par l'UNESCO</strong>, aux côtés des grandes célébrations culturelles mondiales.</p>\n\n<p>La fête s'étend chaque année de septembre au premier dimanche de décembre, culminant dans une apothéose grandiose sur les berges du fleuve Wouri à Douala.</p>\n\n<figure><img src=\"ngd-img:foule-wouri.jpg\" alt=\"Rassemblement du peuple Sawa lors du Ngondo sur les berges du Wouri\"><figcaption>Rassemblement du peuple Sawa lors du Ngondo sur les berges du Wouri</figcaption></figure>\n\n<h2>Unité, Mémoire et Spiritualité</h2>\n\n<p>Le Ngondo est bien plus qu'une fête : c'est l'assemblée annuelle du peuple Sawa. À l'origine, il s'agissait d'une réunion solennelle des Ancêtres pour délibérer sur les grands enjeux de la communauté — la guerre, la paix, les alliances. Les décisions prises lors du Ngondo avaient force de loi pour tous les cantons.</p>\n\n<p>Aujourd'hui, le Ngondo demeure cet espace unique de gouvernance culturelle et de cohésion sociale, où les Chefs Supérieurs de tous les cantons Sawa se réunissent pour invoquer la paix et la prospérité. Il est à la fois un acte de mémoire, un rite de communion avec les ancêtres et une affirmation de l'identité Sawa.</p>\n\n<h2>Les Rituels Majeurs</h2>\n\n<h3>Le Culte des Oracles de l'Eau</h3>\n\n<p>Cœur mystique du festival. Un plongeur initié s'immerge en apnée au fond du fleuve Wouri pour y rencontrer les esprits de l'eau (Mami Wata) et remonter un vase sacré. Les prédictions et messages des ancêtres contenus dans ce vase sont décryptés et lus publiquement en langue Duala.</p>\n\n<h3>L'Assemblée de la Case Sacrée</h3>\n\n<p>Réunion à huis clos des Chefs Supérieurs de tous les cantons Sawa pour invoquer la paix sociale, la solidarité inter-cantonale et bénir les offrandes destinées aux divinités aquatiques du Wouri.</p>\n\n<h3>Le Bain de Purification</h3>\n\n<p>Rituel de protection mystique utilisant des écorces sacrées et des eaux rituelles pour purifier les athlètes, les dignitaires et les pagayeurs avant les épreuves sportives et les cérémonies publiques.</p>\n\n<figure><img src=\"ngd-img:ceremonie-jengu.jpg\" alt=\"Cérémonie Jengu — crachat de feu lors du Ngondo\"><figcaption>Cérémonie Jengu — crachat de feu lors du Ngondo</figcaption></figure>\n\n<h2>Ferveur &amp; Mystère</h2>\n\n<p>Le Ngondo fait coexister le mystique et le festif dans une harmonie unique. Les rites sacrés pratiqués en langue Duala cohabitent avec les joies populaires de la course de pirogues et des caravanes cantonales.</p>\n\n<p>Cette dualité — entre le monde des vivants et celui des ancêtres, entre le sacré et le profane — est l'essence même du Ngondo et la source de son rayonnement international.</p>",
+    "parts": [
+     "<h2>La plus grande fête rituelle Sawa</h2>\n\n<p>Le Ngondo est la plus grande fête rituelle, mystique et culturelle des peuples côtiers, dits Sawa, du Cameroun. Célébré chaque année à Douala, cet événement séculaire matérialise l'unité identitaire de ces communautés et scelle le lien sacré entre les vivants, les ancêtres et les divinités aquatiques.</p>\n\n<p>En reconnaissance de sa valeur culturelle exceptionnelle, le Ngondo est officiellement inscrit au <strong>Patrimoine Culturel Immatériel de l'Humanité par l'UNESCO</strong>, aux côtés des grandes célébrations culturelles mondiales.</p>\n\n<p>La fête s'étend chaque année de septembre au premier dimanche de décembre, culminant dans une apothéose grandiose sur les berges du fleuve Wouri à Douala.</p>\n\n<figure><img src=\"ngd-img:foule-wouri.jpg\" alt=\"Rassemblement du peuple Sawa lors du Ngondo sur les berges du Wouri\"><figcaption>Rassemblement du peuple Sawa lors du Ngondo sur les berges du Wouri</figcaption></figure>",
+     "<h2>Unité, Mémoire et Spiritualité</h2>\n\n<p>Le Ngondo est bien plus qu'une fête : c'est l'assemblée annuelle du peuple Sawa. À l'origine, il s'agissait d'une réunion solennelle des Ancêtres pour délibérer sur les grands enjeux de la communauté — la guerre, la paix, les alliances. Les décisions prises lors du Ngondo avaient force de loi pour tous les cantons.</p>\n\n<p>Aujourd'hui, le Ngondo demeure cet espace unique de gouvernance culturelle et de cohésion sociale, où les Chefs Supérieurs de tous les cantons Sawa se réunissent pour invoquer la paix et la prospérité. Il est à la fois un acte de mémoire, un rite de communion avec les ancêtres et une affirmation de l'identité Sawa.</p>",
+     "<h2>Les Rituels Majeurs</h2>\n\n<h3>Le Culte des Oracles de l'Eau</h3>\n\n<p>Cœur mystique du festival. Un plongeur initié s'immerge en apnée au fond du fleuve Wouri pour y rencontrer les esprits de l'eau (Mami Wata) et remonter un vase sacré. Les prédictions et messages des ancêtres contenus dans ce vase sont décryptés et lus publiquement en langue Duala.</p>\n\n<h3>L'Assemblée de la Case Sacrée</h3>\n\n<p>Réunion à huis clos des Chefs Supérieurs de tous les cantons Sawa pour invoquer la paix sociale, la solidarité inter-cantonale et bénir les offrandes destinées aux divinités aquatiques du Wouri.</p>\n\n<h3>Le Bain de Purification</h3>\n\n<p>Rituel de protection mystique utilisant des écorces sacrées et des eaux rituelles pour purifier les athlètes, les dignitaires et les pagayeurs avant les épreuves sportives et les cérémonies publiques.</p>\n\n<figure><img src=\"ngd-img:ceremonie-jengu.jpg\" alt=\"Cérémonie Jengu — crachat de feu lors du Ngondo\"><figcaption>Cérémonie Jengu — crachat de feu lors du Ngondo</figcaption></figure>",
+     "<h2>Ferveur &amp; Mystère</h2>\n\n<p>Le Ngondo fait coexister le mystique et le festif dans une harmonie unique. Les rites sacrés pratiqués en langue Duala cohabitent avec les joies populaires de la course de pirogues et des caravanes cantonales.</p>\n\n<p>Cette dualité — entre le monde des vivants et celui des ancêtres, entre le sacré et le profane — est l'essence même du Ngondo et la source de son rayonnement international.</p>"
+    ]
+   },
+   "en": {
+    "hero": {
+     "title": "The NGONDO",
+     "kicker": "Overview & History",
+     "lead": "",
+     "image": "foule-wouri.jpg"
+    },
+    "content": "<h2>The Greatest Sawa Ritual Festival</h2>\n\n<p>The Ngondo is the largest ritual, mystical and cultural festival of Cameroon's coastal peoples, known as the Sawa. Celebrated every year in Douala, this age-old event embodies the shared identity of these communities and seals the sacred bond between the living, the ancestors, and the water deities.</p>\n\n<p>In recognition of its exceptional cultural value, the Ngondo is officially inscribed on <strong>UNESCO's Intangible Cultural Heritage of Humanity list</strong>, alongside the world's great cultural celebrations.</p>\n\n<p>The festival runs each year from September to the first Sunday of December, culminating in a grand apotheosis on the banks of the Wouri River in Douala.</p>\n\n<figure><img src=\"ngd-img:foule-wouri.jpg\" alt=\"Gathering of the Sawa people during the Ngondo on the banks of the Wouri\"><figcaption>Gathering of the Sawa people during the Ngondo on the banks of the Wouri</figcaption></figure>\n\n<h2>Unity, Memory and Spirituality</h2>\n\n<p>The Ngondo is far more than a festival: it is the annual assembly of the Sawa people. Originally, it was a solemn gathering of the Ancestors to deliberate on the community's great matters — war, peace, alliances. Decisions made during the Ngondo carried the force of law for all cantons.</p>\n\n<p>Today, the Ngondo remains this unique space of cultural governance and social cohesion, where the Superior Chiefs of all Sawa cantons gather to invoke peace and prosperity. It is at once an act of remembrance, a rite of communion with the ancestors, and an affirmation of Sawa identity.</p>\n\n<h2>The Major Rituals</h2>\n\n<h3>The Cult of the Water Oracles</h3>\n\n<p>The mystical heart of the festival. An initiated diver submerges to the bottom of the Wouri River to meet the water spirits (Mami Wata) and bring up a sacred vase. The predictions and ancestral messages contained within are decoded and read publicly in the Duala language.</p>\n\n<h3>The Assembly of the Sacred Hut</h3>\n\n<p>A closed-door meeting of the Superior Chiefs of all Sawa cantons to invoke social peace, inter-canton solidarity, and to bless the offerings made to the water deities of the Wouri.</p>\n\n<h3>The Purification Bath</h3>\n\n<p>A mystical protection ritual using sacred bark and ritual waters to purify athletes, dignitaries and paddlers before sporting events and public ceremonies.</p>\n\n<figure><img src=\"ngd-img:ceremonie-jengu.jpg\" alt=\"Jengu Ceremony — fire-spitting during the Ngondo\"><figcaption>Jengu Ceremony — fire-spitting during the Ngondo</figcaption></figure>\n\n<h2>Fervour &amp; Mystery</h2>\n\n<p>The Ngondo brings together the mystical and the festive in a unique harmony. Sacred rites performed in the Duala language coexist with the popular joy of the pirogue race and the canton caravans.</p>\n\n<p>This duality — between the world of the living and that of the ancestors, between the sacred and the profane — is the very essence of the Ngondo and the source of its international renown.</p>",
+    "parts": [
+     "<h2>The Greatest Sawa Ritual Festival</h2>\n\n<p>The Ngondo is the largest ritual, mystical and cultural festival of Cameroon's coastal peoples, known as the Sawa. Celebrated every year in Douala, this age-old event embodies the shared identity of these communities and seals the sacred bond between the living, the ancestors, and the water deities.</p>\n\n<p>In recognition of its exceptional cultural value, the Ngondo is officially inscribed on <strong>UNESCO's Intangible Cultural Heritage of Humanity list</strong>, alongside the world's great cultural celebrations.</p>\n\n<p>The festival runs each year from September to the first Sunday of December, culminating in a grand apotheosis on the banks of the Wouri River in Douala.</p>\n\n<figure><img src=\"ngd-img:foule-wouri.jpg\" alt=\"Gathering of the Sawa people during the Ngondo on the banks of the Wouri\"><figcaption>Gathering of the Sawa people during the Ngondo on the banks of the Wouri</figcaption></figure>",
+     "<h2>Unity, Memory and Spirituality</h2>\n\n<p>The Ngondo is far more than a festival: it is the annual assembly of the Sawa people. Originally, it was a solemn gathering of the Ancestors to deliberate on the community's great matters — war, peace, alliances. Decisions made during the Ngondo carried the force of law for all cantons.</p>\n\n<p>Today, the Ngondo remains this unique space of cultural governance and social cohesion, where the Superior Chiefs of all Sawa cantons gather to invoke peace and prosperity. It is at once an act of remembrance, a rite of communion with the ancestors, and an affirmation of Sawa identity.</p>",
+     "<h2>The Major Rituals</h2>\n\n<h3>The Cult of the Water Oracles</h3>\n\n<p>The mystical heart of the festival. An initiated diver submerges to the bottom of the Wouri River to meet the water spirits (Mami Wata) and bring up a sacred vase. The predictions and ancestral messages contained within are decoded and read publicly in the Duala language.</p>\n\n<h3>The Assembly of the Sacred Hut</h3>\n\n<p>A closed-door meeting of the Superior Chiefs of all Sawa cantons to invoke social peace, inter-canton solidarity, and to bless the offerings made to the water deities of the Wouri.</p>\n\n<h3>The Purification Bath</h3>\n\n<p>A mystical protection ritual using sacred bark and ritual waters to purify athletes, dignitaries and paddlers before sporting events and public ceremonies.</p>\n\n<figure><img src=\"ngd-img:ceremonie-jengu.jpg\" alt=\"Jengu Ceremony — fire-spitting during the Ngondo\"><figcaption>Jengu Ceremony — fire-spitting during the Ngondo</figcaption></figure>",
+     "<h2>Fervour &amp; Mystery</h2>\n\n<p>The Ngondo brings together the mystical and the festive in a unique harmony. Sacred rites performed in the Duala language coexist with the popular joy of the pirogue race and the canton caravans.</p>\n\n<p>This duality — between the world of the living and that of the ancestors, between the sacred and the profane — is the very essence of the Ngondo and the source of its international renown.</p>"
+    ]
+   }
+  },
+  "programme": {
+   "fr": {
+    "hero": {
+     "title": "Programmation Ngondo 2026",
+     "kicker": "Programme Officiel",
+     "lead": "De septembre à décembre 2026 — caravanes cantonales, veillées culturelles, finales des compétitions et grande apothéose sur les berges du Wouri. Thème 2026 : L'Anticipation et la Vigilance.",
+     "image": ""
+    },
+    "content": "<h2>Septembre – Novembre 2026 — Phase des Caravanes</h2>\n\nSept. – Nov.<br>\n\n<p>Caravanes Culturelles — Canton Deido</p>\n\n<p>Art culinaire Sawa, musiques Ngos &amp; Bolobo, artisanat. Éliminatoires de lutte.</p>\n\n<p>Canton Deido, Douala</p>\n\n<p>Accès libre</p>\n\nSept. – Nov.<br>\n\n<p>Caravanes Culturelles — Canton Akwa</p>\n\n<p>Foire itinérante avec démonstrations culturelles et présélections Miss Ngondo.</p>\n\n<p>Canton Akwa, Douala</p>\n\n<p>Accès libre</p>\n\nSept. – Nov.<br>\n\n<p>Caravanes Culturelles — Canton Bell</p>\n\n<p>Traditions Bell, musique patrimoniale et ateliers langue Duala.</p>\n\n<p>Canton Bell, Douala</p>\n\n<p>Accès libre</p>\n\n<h2>Vendredi 4 – Samedi 5 Décembre 2026 — Veillées &amp; Finales</h2>\n\n4–5 Déc.<br>\n\n<p>Finales — Lutte Traditionnelle Sawa</p>\n\n<p>Affrontement des meilleurs lutteurs des cantons Sawa. Compétition très prisée du public.</p>\n\n<p>Arène principale, Douala</p>\n\n5 Déc.<br>\n\n<p>Élection de Miss Ngondo 2026</p>\n\n<p>Concours de beauté et d'éloquence couronnant la jeune femme Sawa maîtrisant le mieux sa langue, sa culture et ses traditions.</p>\n\n<p>Salle de cérémonie, Douala</p>\n\n4–5 Déc.<br>\n\n<p>Grandes Veillées Culturelles</p>\n\n<p>Soirées musicales avec les maîtres des musiques patrimoniales Sawa — chants, danses et percussions.</p>\n\n<p>Esplanade du Wouri</p>\n\n<p>Accès libre</p>\n\n<h2>Dimanche 6 Décembre 2026 — L'APOTHÉOSE</h2>\n\n<p>Grand rassemblement sur les berges du Wouri — Accès libre pour tous</p>\n\n6 Déc.<br>\n\n<p>Assemblée de la Case Sacrée</p>\n\n<p>Réunion des Chefs Supérieurs des cantons Sawa pour invoquer la paix et bénir les offrandes. Cérémonie à huis clos.</p>\n\n<p>Case Sacrée</p>\n\n<p>Rituel</p>\n\n6 Déc.<br>\n\n<p>Culte des Oracles de l'Eau — Rituel Central</p>\n\n<p>Le plongeur initié s'immerge dans le Wouri pour rencontrer Mami Wata et remonter le vase sacré. Lecture publique des messages des ancêtres en langue Duala. Moment le plus attendu du Ngondo.</p>\n\n<p>Berges du Wouri</p>\n\n<p>Rituel central</p>\n\n6 Déc.<br>\n\n<p>Grande Course de Pirogues</p>\n\n<p>Spectaculaire course des pirogues géantes sculptées à la main, opposant les équipes de pagayeurs de tous les cantons Sawa sur le fleuve Wouri.</p>\n\n<p>Fleuve Wouri</p>\n\n<p>Accès libre</p>"
+   },
+   "en": {
+    "hero": {
+     "title": "Ngondo 2026 Programme",
+     "kicker": "Official Programme",
+     "lead": "From September to December 2026 — canton caravans, cultural evening events, competition finals and the grand apotheosis on the banks of the Wouri. 2026 Theme: Anticipation and Vigilance.",
+     "image": ""
+    },
+    "content": "<h2>September – November 2026 — Caravan Phase</h2>\n\nSept. – Nov.<br>\n\n<p>Cultural Caravans — Déido Canton</p>\n\n<p>Sawa culinary art, Ngos &amp; Bolobo music, craftsmanship. Wrestling qualifiers.</p>\n\n<p>Déido Canton, Douala</p>\n\n<p>Free admission</p>\n\nSept. – Nov.<br>\n\n<p>Cultural Caravans — Akwa Canton</p>\n\n<p>Travelling fair with cultural demonstrations and Miss Ngondo pre-selections.</p>\n\n<p>Akwa Canton, Douala</p>\n\n<p>Free admission</p>\n\nSept. – Nov.<br>\n\n<p>Cultural Caravans — Bell Canton</p>\n\n<p>Bell traditions, heritage music and Duala language workshops.</p>\n\n<p>Bell Canton, Douala</p>\n\n<p>Free admission</p>\n\n<h2>Friday 4 – Saturday 5 December 2026 — Evening Events &amp; Finals</h2>\n\n4–5 Dec.<br>\n\n<p>Finals — Traditional Sawa Wrestling</p>\n\n<p>The best wrestlers from the Sawa cantons face off. A highly popular competition.</p>\n\n<p>Main Arena, Douala</p>\n\n5 Dec.<br>\n\n<p>Miss Ngondo 2026 Election</p>\n\n<p>A beauty and eloquence pageant crowning the young Sawa woman who best embodies her language, culture and traditions.</p>\n\n<p>Ceremony Hall, Douala</p>\n\n4–5 Dec.<br>\n\n<p>Grand Cultural Evenings</p>\n\n<p>Musical evenings with masters of Sawa heritage music — songs, dances and percussion.</p>\n\n<p>Wouri Esplanade</p>\n\n<p>Free admission</p>\n\n<h2>Sunday 6 December 2026 — THE APOTHEOSIS</h2>\n\n<p>A grand gathering on the banks of the Wouri — free admission for all</p>\n\n6 Dec.<br>\n\n<p>Assembly of the Sacred Hut</p>\n\n<p>A gathering of the Superior Chiefs of the Sawa cantons to invoke peace and bless the offerings. A closed-door ceremony.</p>\n\n<p>Sacred Hut</p>\n\n<p>Ritual</p>\n\n6 Dec.<br>\n\n<p>Cult of the Water Oracles — Central Ritual</p>\n\n<p>The initiated diver submerges into the Wouri to meet Mami Wata and bring up the sacred vase. Public reading of the ancestors' messages in the Duala language. The most anticipated moment of the Ngondo.</p>\n\n<p>Banks of the Wouri</p>\n\n<p>Central ritual</p>\n\n6 Dec.<br>\n\n<p>Grand Pirogue Race</p>\n\n<p>A spectacular race of hand-carved giant pirogues, pitting paddling teams from all the Sawa cantons against one another on the Wouri River.</p>\n\n<p>Wouri River</p>\n\n<p>Free admission</p>"
+   }
+  },
+  "galerie": {
+   "fr": {
+    "hero": {},
+    "content": "<figure><img src=\"ngd-img:ceremonie-jengu.jpg\" alt=\"Cérémonie Jengu Ngondo\"><figcaption>Cérémonie Jengu Ngondo</figcaption></figure><figure><img src=\"ngd-img:pirogues-wouri.jpg\" alt=\"Course de pirogues Wouri\"><figcaption>Course de pirogues Wouri</figcaption></figure><figure><img src=\"ngd-img:danses-traditionnelles.jpg\" alt=\"Danses traditionnelles Sawa\"><figcaption>Danses traditionnelles Sawa</figcaption></figure><figure><img src=\"ngd-img:bassa-mbodi-epee-gaston.jpg\" alt=\"Chef Supérieur Canton Bassa\"><figcaption>Chef Supérieur Canton Bassa</figcaption></figure><figure><img src=\"ngd-img:bele-bele-mbappe-bwanga.jpg\" alt=\"Chef Supérieur Bèlè Bèlè\"><figcaption>Chef Supérieur Bèlè Bèlè</figcaption></figure><figure><img src=\"ngd-img:bonambela-din-dika-akwa.jpg\" alt=\"King Akwa Chef Supérieur\"><figcaption>King Akwa Chef Supérieur</figcaption></figure><figure><img src=\"ngd-img:foule-wouri.jpg\" alt=\"Foule festival Ngondo\"><figcaption>Foule festival Ngondo</figcaption></figure><figure><img src=\"ngd-img:njo-njo-douala-manga-bell.jpg\" alt=\"King Bell Chef Supérieur\"><figcaption>King Bell Chef Supérieur</figcaption></figure><figure><img src=\"ngd-img:deido-ekwalla-essaka-frederic-james.jpg\" alt=\"Chef Supérieur Deïdo\"><figcaption>Chef Supérieur Deïdo</figcaption></figure><figure><img src=\"ngd-img:LTM_RENCONTRE_NGONDO_ET_FNE_1.jpeg\" alt=\"Rencontre Ngondo FNE\"><figcaption>Rencontre Ngondo FNE</figcaption></figure><figure><img src=\"ngd-img:LTM_RENCONTRE_NGONDO_ET_FNE_2.jpeg\" alt=\"Convention Ngondo FNE\"><figcaption>Convention Ngondo FNE</figcaption></figure><figure><img src=\"ngd-img:LTM_RENCONTRE_NGONDO_ET_FNE_3.jpeg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure><figure><img src=\"ngd-img:bonkeng-penja-dissake-dieudonne.jpg\" alt=\"Chef Supérieur Bonkeng-Penja\"><figcaption>Chef Supérieur Bonkeng-Penja</figcaption></figure><figure><img src=\"ngd-img:bakoko-moungo-njoke-essane-njoke.jpg\" alt=\"Chef Supérieur Bakoko-Moungo\"><figcaption>Chef Supérieur Bakoko-Moungo</figcaption></figure><figure><img src=\"ngd-img:bakoko-wouri-songue-madiba-erick-jamil.jpg\" alt=\"Chef Supérieur Bakoko-Wouri\"><figcaption>Chef Supérieur Bakoko-Wouri</figcaption></figure><figure><img src=\"ngd-img:bodiman-ngalle-edouard.jpg\" alt=\"Chef Supérieur Bodiman\"><figcaption>Chef Supérieur Bodiman</figcaption></figure><figure><img src=\"ngd-img:elong-ehode-mbebi-michel.jpg\" alt=\"Chef Supérieur Élong\"><figcaption>Chef Supérieur Élong</figcaption></figure><figure><img src=\"ngd-img:malimba-matanda-eugene-jacques.jpg\" alt=\"Chef Supérieur Malimba\"><figcaption>Chef Supérieur Malimba</figcaption></figure><figure><img src=\"ngd-img:wouri-bwele-edimo-alexandre-martin.jpg\" alt=\"Chef Supérieur Wouri-Bwélè\"><figcaption>Chef Supérieur Wouri-Bwélè</figcaption></figure><figure><img src=\"ngd-img:ngondo-2019-lutte traditionel.webp\" alt=\"Lutte traditionnelle Sawa\"><figcaption>Lutte traditionnelle Sawa</figcaption></figure><figure><img src=\"ngd-img:miss ngondo-2025.jpg\" alt=\"Miss Ngondo\"><figcaption>Miss Ngondo</figcaption></figure><figure><img src=\"ngd-img:LTM_RENCONTRE_NGONDO_ET_FNE_4.jpeg\" alt=\"Réunion cantons\"><figcaption>Réunion cantons</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(1).jpg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(5).jpg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(10).jpg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(15).jpg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(20).jpg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(25).jpg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(30).jpg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(35).jpg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(40).jpg\" alt=\"Caravane Ngondo 2026\"><figcaption>Caravane Ngondo 2026</figcaption></figure>"
+   },
+   "en": {
+    "hero": {},
+    "content": "<figure><img src=\"ngd-img:ceremonie-jengu.jpg\" alt=\"Ngondo Jengu Ceremony\"><figcaption>Ngondo Jengu Ceremony</figcaption></figure><figure><img src=\"ngd-img:pirogues-wouri.jpg\" alt=\"Wouri pirogue race\"><figcaption>Wouri pirogue race</figcaption></figure><figure><img src=\"ngd-img:danses-traditionnelles.jpg\" alt=\"Traditional Sawa dances\"><figcaption>Traditional Sawa dances</figcaption></figure><figure><img src=\"ngd-img:bassa-mbodi-epee-gaston.jpg\" alt=\"Superior Chief of Bassa Canton\"><figcaption>Superior Chief of Bassa Canton</figcaption></figure><figure><img src=\"ngd-img:bele-bele-mbappe-bwanga.jpg\" alt=\"Superior Chief of Bèlè Bèlè\"><figcaption>Superior Chief of Bèlè Bèlè</figcaption></figure><figure><img src=\"ngd-img:bonambela-din-dika-akwa.jpg\" alt=\"King Akwa, Superior Chief\"><figcaption>King Akwa, Superior Chief</figcaption></figure><figure><img src=\"ngd-img:foule-wouri.jpg\" alt=\"Ngondo festival crowd\"><figcaption>Ngondo festival crowd</figcaption></figure><figure><img src=\"ngd-img:njo-njo-douala-manga-bell.jpg\" alt=\"King Bell, Superior Chief\"><figcaption>King Bell, Superior Chief</figcaption></figure><figure><img src=\"ngd-img:deido-ekwalla-essaka-frederic-james.jpg\" alt=\"Superior Chief of Déido\"><figcaption>Superior Chief of Déido</figcaption></figure><figure><img src=\"ngd-img:LTM_RENCONTRE_NGONDO_ET_FNE_1.jpeg\" alt=\"Ngondo FNE meeting\"><figcaption>Ngondo FNE meeting</figcaption></figure><figure><img src=\"ngd-img:LTM_RENCONTRE_NGONDO_ET_FNE_2.jpeg\" alt=\"Ngondo FNE agreement\"><figcaption>Ngondo FNE agreement</figcaption></figure><figure><img src=\"ngd-img:LTM_RENCONTRE_NGONDO_ET_FNE_3.jpeg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure><figure><img src=\"ngd-img:bonkeng-penja-dissake-dieudonne.jpg\" alt=\"Superior Chief of Bonkeng-Penja\"><figcaption>Superior Chief of Bonkeng-Penja</figcaption></figure><figure><img src=\"ngd-img:bakoko-moungo-njoke-essane-njoke.jpg\" alt=\"Superior Chief of Bakoko-Moungo\"><figcaption>Superior Chief of Bakoko-Moungo</figcaption></figure><figure><img src=\"ngd-img:bakoko-wouri-songue-madiba-erick-jamil.jpg\" alt=\"Superior Chief of Bakoko Wouri\"><figcaption>Superior Chief of Bakoko Wouri</figcaption></figure><figure><img src=\"ngd-img:bodiman-ngalle-edouard.jpg\" alt=\"Superior Chief of Bodiman\"><figcaption>Superior Chief of Bodiman</figcaption></figure><figure><img src=\"ngd-img:elong-ehode-mbebi-michel.jpg\" alt=\"Superior Chief of Élong\"><figcaption>Superior Chief of Élong</figcaption></figure><figure><img src=\"ngd-img:malimba-matanda-eugene-jacques.jpg\" alt=\"Superior Chief of Malimba\"><figcaption>Superior Chief of Malimba</figcaption></figure><figure><img src=\"ngd-img:wouri-bwele-edimo-alexandre-martin.jpg\" alt=\"Superior Chief of Wouri-Bwélé\"><figcaption>Superior Chief of Wouri-Bwélé</figcaption></figure><figure><img src=\"ngd-img:ngondo-2019-lutte traditionel.webp\" alt=\"Traditional Sawa wrestling\"><figcaption>Traditional Sawa wrestling</figcaption></figure><figure><img src=\"ngd-img:miss ngondo-2025.jpg\" alt=\"Miss Ngondo\"><figcaption>Miss Ngondo</figcaption></figure><figure><img src=\"ngd-img:LTM_RENCONTRE_NGONDO_ET_FNE_4.jpeg\" alt=\"Canton meeting\"><figcaption>Canton meeting</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(1).jpg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(5).jpg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(10).jpg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(15).jpg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(20).jpg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(25).jpg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(30).jpg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(35).jpg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure><figure><img src=\"ngd-img:Caravane%20ngondo%202026%20(40).jpg\" alt=\"2026 Ngondo Caravan\"><figcaption>2026 Ngondo Caravan</figcaption></figure>"
+   }
+  }
+ },
+ "article": {
+  "fr": {
+   "hero": {
+    "title": "Tradition et vivre-ensemble : le NGONDO reçoit une haute autorité traditionnelle du Mbam à Douala",
+    "kicker": "Diplomatie traditionnelle · 24 juin 2026",
+    "lead": "Palais de la Culture Sawa, siège du NGONDO — Douala",
+    "image": "actualites/mbam-ngondo-01.jpg"
+   },
+   "lead": "Ce mercredi 24 juin 2026, le Palais de la Culture Sawa, siège du NGONDO, a servi de cadre à une rencontre fraternelle placée sous le sceau du dialogue des cultures et du vivre-ensemble.",
+   "content": "<p>Ce mercredi 24 juin 2026, le Palais de la Culture Sawa, siège du NGONDO, a servi de cadre à une rencontre fraternelle placée sous le sceau du dialogue des cultures et du vivre-ensemble.</p>\n\n<p>Le NGONDO y a reçu Sa Majesté Camille Moute à Bidias, Chef Supérieur du Canton Nkokoé dans le département du Mbam-et-Inoubou, Patriarche du Mbam, Directeur Général du Fonds National de l'Emploi (FNE) et Promoteur du Festival « Mbam'Art et Développement », ceci en marge de son séjour de travail à Douala.</p>\n\n<p>Il ressort de cette visite la conviction qu'à travers la tradition, le Cameroun pourra consolider son vivre-ensemble et renforcer son unité, de même que les liens de fraternité entre les peuples.</p>\n\n<p>Cette rencontre s'inscrit dans la continuité du partenariat déjà noué entre le NGONDO et le FNE, et illustre la volonté commune des institutions traditionnelles camerounaises de dialoguer par-delà les frontières régionales et ethniques, au service d'un Cameroun uni dans sa diversité.</p>",
+   "gallery": [
+    {
+     "src": "actualites/mbam-ngondo-01.jpg",
+     "alt": "Photo de famille — délégation Ngondo et S.M. Camille Moute à Bidias"
+    },
+    {
+     "src": "actualites/mbam-ngondo-02.jpg",
+     "alt": "Accueil et échange de cadeaux"
+    },
+    {
+     "src": "actualites/mbam-ngondo-03.jpg",
+     "alt": "Remise protocolaire"
+    },
+    {
+     "src": "actualites/mbam-ngondo-04.jpg",
+     "alt": "Arrivée de la délégation"
+    },
+    {
+     "src": "actualites/mbam-ngondo-05.jpg",
+     "alt": "Dignitaires en assemblée"
+    },
+    {
+     "src": "actualites/mbam-ngondo-06.jpg",
+     "alt": "Chefs supérieurs assis en attente"
+    },
+    {
+     "src": "actualites/mbam-ngondo-07.jpg",
+     "alt": "Allocution au micro"
+    },
+    {
+     "src": "actualites/mbam-ngondo-08.jpg",
+     "alt": "Assistance suivant les échanges"
+    },
+    {
+     "src": "actualites/mbam-ngondo-09.jpg",
+     "alt": "Prestation de danse traditionnelle"
+    },
+    {
+     "src": "actualites/mbam-ngondo-10.jpg",
+     "alt": "Remise d'un présent honorifique"
+    },
+    {
+     "src": "actualites/mbam-ngondo-11.jpg",
+     "alt": "Salutation entre chefs traditionnels"
+    },
+    {
+     "src": "actualites/mbam-ngondo-12.jpg",
+     "alt": "Prestation culturelle devant l'assemblée"
+    },
+    {
+     "src": "actualites/mbam-ngondo-13.jpg",
+     "alt": "Échanges entre dignitaires"
+    },
+    {
+     "src": "actualites/mbam-ngondo-14.jpg",
+     "alt": "Prise de parole devant l'assemblée du Ngondo"
+    }
+   ]
+  },
+  "en": {
+   "hero": {
+    "title": "Tradition and Coexistence: the NGONDO Welcomes a Traditional Authority from the Mbam in Douala",
+    "kicker": "Traditional Diplomacy · 24 June 2026",
+    "lead": "Sawa Palace of Culture, headquarters of the NGONDO — Douala",
+    "image": "actualites/mbam-ngondo-01.jpg"
+   },
+   "lead": "On Wednesday 24 June 2026, the Sawa Palace of Culture, headquarters of the NGONDO, hosted a fraternal meeting centred on the dialogue of cultures and the spirit of coexistence.",
+   "content": "<p>On Wednesday 24 June 2026, the Sawa Palace of Culture, headquarters of the NGONDO, hosted a fraternal meeting centred on the dialogue of cultures and the spirit of coexistence.</p>\n\n<p>The NGONDO welcomed His Majesty Camille Moute à Bidias, Superior Chief of Nkokoé Canton in the Mbam-et-Inoubou department, Patriarch of the Mbam, Chief Executive Officer of the National Employment Fund (FNE), and promoter of the &quot;Mbam'Art et Développement&quot; Festival, on the sidelines of his working stay in Douala.</p>\n\n<p>The visit affirmed a shared conviction: that through tradition, Cameroon can strengthen coexistence, deepen national unity, and reinforce the bonds of fraternity between its peoples.</p>\n\n<p>This meeting builds on the existing partnership between the NGONDO and the FNE, and reflects the shared commitment of Cameroon's traditional institutions to dialogue across regional and ethnic lines, in service of a Cameroon united in its diversity.</p>",
+   "gallery": [
+    {
+     "src": "actualites/mbam-ngondo-01.jpg",
+     "alt": "Group photo — Ngondo delegation and H.M. Camille Moute à Bidias"
+    },
+    {
+     "src": "actualites/mbam-ngondo-02.jpg",
+     "alt": "Welcome and exchange of gifts"
+    },
+    {
+     "src": "actualites/mbam-ngondo-03.jpg",
+     "alt": "Formal presentation"
+    },
+    {
+     "src": "actualites/mbam-ngondo-04.jpg",
+     "alt": "Arrival of the delegation"
+    },
+    {
+     "src": "actualites/mbam-ngondo-05.jpg",
+     "alt": "Dignitaries in assembly"
+    },
+    {
+     "src": "actualites/mbam-ngondo-06.jpg",
+     "alt": "Superior Chiefs seated in attendance"
+    },
+    {
+     "src": "actualites/mbam-ngondo-07.jpg",
+     "alt": "Address at the microphone"
+    },
+    {
+     "src": "actualites/mbam-ngondo-08.jpg",
+     "alt": "Audience following the proceedings"
+    },
+    {
+     "src": "actualites/mbam-ngondo-09.jpg",
+     "alt": "Traditional dance performance"
+    },
+    {
+     "src": "actualites/mbam-ngondo-10.jpg",
+     "alt": "Presentation of an honorary gift"
+    },
+    {
+     "src": "actualites/mbam-ngondo-11.jpg",
+     "alt": "Greeting between traditional chiefs"
+    },
+    {
+     "src": "actualites/mbam-ngondo-12.jpg",
+     "alt": "Cultural performance before the assembly"
+    },
+    {
+     "src": "actualites/mbam-ngondo-13.jpg",
+     "alt": "Exchanges between dignitaries"
+    },
+    {
+     "src": "actualites/mbam-ngondo-14.jpg",
+     "alt": "Address before the Ngondo assembly"
+    }
+   ]
+  }
+ },
+ "home": {
+  "fr": " Accueil | NGONDO 2026 — Douala, Cameroun ACTU Caravane NGONDO 2026 : étape mémorable dans le Canton Wouri Bwélé — 28 juin 2026 Le NGONDO reçoit S.M. Camille Moute à Bidias, Chef du Canton Nkokoé du Mbam Thème 2026 : « L'Anticipation et la Vigilance » — Apothéose le 6 décembre sur le Wouri Partenariat NGONDO-FNE signé au Palais de la Culture Sawa — emploi et entrepreneuriat Sawa Caravane NGONDO 2026 : étape mémorable dans le Canton Wouri Bwélé — 28 juin 2026 Le NGONDO reçoit S.M. Camille Moute à Bidias, Chef du Canton Nkokoé du Mbam Thème 2026 : « L'Anticipation et la Vigilance » — Apothéose le 6 décembre sur le Wouri Partenariat NGONDO-FNE signé au Palais de la Culture Sawa — emploi et entrepreneuriat Sawa Caravane 2026 Canton Wouri Bwélé au cœur de « L'Éveil » : une escale mémorable du NGONDO 28 juin 2026  ·  Canton Wouri Bwélé  ·  Lire l'article Diplomatie culturelle Tradition et vivre-ensemble : le NGONDO reçoit une haute autorité traditionnelle du Mbam à Douala 24 juin 2026  ·  Palais de la Culture Sawa  ·  Lire l'article NGONDO 2026 Programme officiel : apothéose sur les berges du Wouri le 6 décembre 2026 Décembre 2026  ·  Douala, Cameroun  ·  Voir le programme Partenariat NGONDO et FNE signent une convention pour l'emploi des jeunes Sawa 24 juin 2026 Programme Thème 2026 : L'Anticipation et la Vigilance — appel du Président Juin 2026 Culture Mangando 2026 : les danses Sawa s'invitent dans les rues de Douala NGONDO 2024 Éditorial S.M. Mbodi Épée Gaston : « Jajongwanele o Kotome » — le message du Président Kalat'a NGONDO 2025 Compétition Grande course de pirogues : 13 cantons en lice sur le Wouri le 6 déc. 6 décembre 2026 NGONDO 2026 — Apothéose : Dimanche 6 Décembre Chargement… Billets & Accès \" Mot du Président L'Anticipation et la Vigilance Frères et Sœurs Sawa, le NGONDO 2026 nous invite à porter haut les valeurs qui ont forgé notre identité depuis des siècles. Le thème de cette édition — L'Anticipation et la Vigilance — n'est pas un slogan : c'est un appel à l'action collective. Développer une conscience collective face aux défis d'aujourd'hui, préserver et transmettre l'héritage culturel Sawa aux générations montantes, consolider l'unité communautaire : tels sont les engagements que nous prenons ensemble. Que le fleuve Wouri continue de porter nos messages d'espoir et de cohésion. Jajongwanele o Kotome. S.M. Mbodi Épée Gaston Président Exécutif du NGONDO 2026 · Chef Supérieur du Canton Bassa Calendrier officiel Programme du NGONDO 2026 Thème 2026 : L'Anticipation et la Vigilance. De juillet à décembre — caravanes cantonales, veillées, finales et grande apothéose sur les berges du Wouri le 6 décembre. Juil. – Nov. 2026 Caravanes Culturelles dans les 13 Cantons Foires itinérantes dans les cantons Sawa. Art culinaire (Ndolé), musiques Ngos & Bolobo, artisanat. Éliminatoires de lutte et présélections Miss NGONDO. — Déjà en cours ! Accès libre 13 Cantons En cours 4–5 Déc. Veillées Grandes Veillées Culturelles & Finales Finales lutte traditionnelle Sawa. Élection Miss NGONDO 2026 — beauté, éloquence et maîtrise de la culture Sawa. Grandes soirées avec Mangando et cérémonies au Palais de la Culture Sawa. Lutte Sawa Miss NGONDO Mangando 6 Déc. APOTHÉOSE Apothéose sur les Berges du Wouri Rituel sacré — plongeur initié remontant le vase des ancêtres depuis le Wouri. Messages lus en langue Duala. Grande course de pirogues. Assemblée des Chefs Supérieurs. Retransmission sur écrans géants. APOTHÉOSE Rituel de l'eau Pirogues Accès libre Programme complet 2026 Accès & Billetterie Dimension mystique Les Rituels Majeurs du NGONDO Culte des Oracles de l'Eau Plongeur initié remontant le vase sacré du Wouri — messages des ancêtres lus en langue Duala lors de l'apothéose. Rituel central Assemblée de la Case Sacrée Réunion des Chefs Supérieurs de tous les cantons Sawa au Palais de la Culture Sawa pour invoquer la paix. Chefs Sawa Bain de Purification Rituel d'écorces sacrées pour purifier athlètes, dignitaires et pagayeurs avant les épreuves. Protection En savoir plus sur les rituels Peuples de la côte Les 13 Cantons Participants Voir les 13 cantons 1 Canton Bassa du Wouri S.M. Mbodi Épée Gaston Chef Supérieur · Président du NGONDO 2026 Premier occupant des berges du Wouri avec les Bakoko. Le plus vaste des cantons — 23 villages, 75% du département du Wouri. Présidence 2026 Découvrir le canton → 2 Canton Bèlè Bèlè S.M. Paul Milord Mbappe Bwanga Chef Supérieur du Canton Bèlè Bèlè Fondé par Bèlè ba Doo qui traversa le Wouri. Porteur historique de la vision KIEL'A NGONDO. Chef Supérieur Découvrir le canton → 3 Canton Deïdo S.M. Ekwalla Essaka Frédéric James Chef Supérieur du Canton Deïdo Canton de l'ancêtre Ebele parti à la recherche de sel. Cinq lignages : Bonajinge, Bonateki, Bonatene, Bonamoudourou, Bonantone. Peuple de l'eau Découvrir le canton → 4 Canton Bonambela (Akwa) S.M. Dr Louis Din Dika Akwa King Akwa · Chef Supérieur Royaume du légendaire King Dika Mpondo. 20 villages sous l'emblème de l'Aigle. Mbela Mbengue et Mbela Jedu. L'Aigle royal Découvrir le canton → … et 9 autres cantons, chacun porteur d'une histoire, d'un chef supérieur et de traditions qui lui sont propres. Découvrir les 13 cantons & leurs chefs Gouvernance traditionnelle Le Bureau Exécutif du NGONDO 2026 Désigné pour un mandat de deux ans à l'issue de l'Assemblée Générale du 7 mars 2026 au Palais de la Culture Sawa, le bureau exécutif du Ngondo est issu de l'assemblée des Chefs Supérieurs des 13 cantons Sawa — garant de la continuité rituelle et de l'organisation de chaque édition. S.M. Mbodi Épée Gaston Président Exécutif du NGONDO 2026 Chef Supérieur du Canton Bassa du Wouri. Conduit l'institution pour l'édition 2026 placée sous le thème « L'Anticipation et la Vigilance ». Présidence S.M. Nabil Songue Madiba 1ᵉʳ Vice-Président du NGONDO Chef Supérieur du Canton Bakoko Wouri. Membre du bureau exécutif désigné le 7 mars 2026. 1ʳᵉ Vice-Présidence S.M. Essawe Njocke Maurice 2ᵉ Vice-Président du NGONDO Chef Supérieur du Canton Bakoko-Moungo. Membre du bureau exécutif désigné le 7 mars 2026. 2ᵉ Vice-Présidence Gobina Priso Charles Conseiller Membre du bureau exécutif du NGONDO, désigné à l'issue de l'Assemblée Générale du 7 mars 2026. Conseiller Ngando Motassi Jean Pierre Trésorier Adjoint Membre du bureau exécutif du NGONDO, désigné à l'issue de l'Assemblée Générale du 7 mars 2026. Trésorerie En savoir plus sur le Ngondo Tradition Sawa La Grande Course de Pirogues Épreuve d'endurance sur le Wouri — pirogues géantes sculptées à la main, manœuvrées par des dizaines de pagayeurs au rythme des tambours. Les pagayeurs du Wouri Bosua sont réputés en communion avec les Miengu. Chaque canton engage son équipe dans cette compétition bien plus qu'un sport : une affirmation d'identité et de lien avec le fleuve sacré. Découvrir la course 300+ Ans de tradition 50 000+ Participants 13 Cantons Sawa UNESCO Patrimoine mondial Visuels officiels Galerie Photos Toutes les photos Restez informé Infolettre du NGONDO Recevez le programme officiel, les actualités des caravanes et les informations pratiques pour le NGONDO 2026. Votre adresse email S'inscrire En vous inscrivant, vous acceptez nos communications. Désabonnement à tout moment. ",
+  "en": " Home | NGONDO 2026 — Douala, Cameroon NEWS NGONDO 2026 Caravan: a memorable stop in Wouri Bwélé Canton — June 28, 2026 NGONDO welcomes H.M. Camille Moute à Bidias, Chief of Nkokoé Canton, Mbam 2026 Theme: \"Anticipation and Vigilance\" — Apotheosis on December 6th on the Wouri NGONDO-FNE Partnership signed at the Sawa Cultural Palace — Sawa jobs and entrepreneurship NGONDO 2026 Caravan: a memorable stop in Wouri Bwélé Canton — June 28, 2026 NGONDO welcomes H.M. Camille Moute à Bidias, Chief of Nkokoé Canton, Mbam 2026 Theme: \"Anticipation and Vigilance\" — Apotheosis on December 6th on the Wouri NGONDO-FNE Partnership signed at the Sawa Cultural Palace — Sawa jobs and entrepreneurship 2026 Caravan Wouri Bwélé Canton at the heart of \"The Awakening\": a memorable stop for NGONDO June 28, 2026  ·  Wouri Bwélé Canton  ·  Read the article Cultural Diplomacy Tradition and Coexistence: the NGONDO Welcomes a Traditional Authority from the Mbam June 24, 2026  ·  Sawa Cultural Palace  ·  Read the article NGONDO 2026 Official programme: apotheosis on the banks of the Wouri on December 6, 2026 December 2026  ·  Douala, Cameroon  ·  View the programme Partnership NGONDO and FNE sign an agreement for Sawa youth employment June 24, 2026 Programme 2026 Theme: Anticipation and Vigilance — a call from the President June 2026 Culture Mangando 2026: Sawa dances take over the streets of Douala NGONDO 2024 Editorial H.M. Mbodi Épée Gaston: \"Jajongwanele o Kotome\" — the President's message Kalat'a NGONDO 2025 Competition Grand pirogue race: 13 cantons compete on the Wouri on Dec. 6 December 6, 2026 NGONDO 2026 — Apotheosis: Sunday, December 6th Loading… Tickets & Access \" A Word from the President Anticipation and Vigilance Sawa brothers and sisters, NGONDO 2026 invites us to uphold the values that have shaped our identity for centuries. This edition's theme — Anticipation and Vigilance — is not a slogan: it is a call to collective action. Building a collective awareness of today's challenges, preserving and passing on the Sawa cultural heritage to the rising generations, strengthening community unity: these are the commitments we make together. May the Wouri River continue to carry our messages of hope and unity. Jajongwanele o Kotome. H.M. Mbodi Épée Gaston Executive President of NGONDO 2026 · Superior Chief of Bassa Canton Official Calendar NGONDO 2026 Programme 2026 Theme: Anticipation and Vigilance. From July to December — cantonal caravans, evening gatherings, finals and the grand apotheosis on the banks of the Wouri on December 6th. Jul. – Nov. 2026 Cultural Caravans in the 13 Cantons Travelling fairs across the Sawa cantons. Culinary arts (Ndolé), Ngos & Bolobo heritage music, crafts. Wrestling eliminations and Miss NGONDO preliminary rounds. — Already underway! Free Entry 13 Cantons Underway Dec. 4–5 Evenings Grand Cultural Evenings & Finals Finals of the traditional Sawa wrestling competition. Election of Miss NGONDO 2026 — beauty, eloquence and mastery of Sawa culture. Grand evenings with Mangando and ceremonies at the Sawa Cultural Palace. Sawa Wrestling Miss NGONDO Mangando Dec. 6 APOTHEOSIS Apotheosis on the Banks of the Wouri Sacred ritual — an initiated diver retrieves the ancestors' vessel from the Wouri. Messages read in the Duala language. Grand pirogue race. Assembly of the Superior Chiefs. Broadcast on giant screens. APOTHEOSIS Water Ritual Pirogues Free Entry Full 2026 Programme Access & Tickets Mystical Dimension The Major Rituals of the Ngondo Cult of the Water Oracles An initiated diver retrieves the sacred vessel from the Wouri — the ancestors' messages, read in the Duala language during the apotheosis. Central Ritual The Sacred House Assembly A gathering of the Superior Chiefs of all Sawa cantons at the Sawa Cultural Palace to invoke peace. Sawa Chiefs The Purification Bath A ritual using sacred bark to purify athletes, dignitaries and paddlers before the events. Protection Learn more about the rituals Peoples of the Coast The 13 Participating Cantons View the 13 cantons 1 Bassa du Wouri Canton H.M. Mbodi Épée Gaston Superior Chief · President of NGONDO 2026 First settlers of the Wouri riverbanks alongside the Bakoko. The largest of the Wouri cantons — 23 villages, 75% of the department. Presidency 2026 Discover the canton → 2 Bèlè Bèlè Canton H.M. Paul Milord Mbappe Bwanga Superior Chief of Bèlè Bèlè Canton Founded by Bèlè ba Doo, who crossed the Wouri. Historic bearer of the KIEL'A NGONDO vision. Superior Chief Discover the canton → 3 Deïdo Canton H.M. Ekwalla Essaka Frédéric James Superior Chief of Deïdo Canton Canton of the ancestor Ebele, who set off in search of salt. Five lineages: Bonajinge, Bonateki, Bonatene, Bonamoudourou, Bonantone. People of the Water Discover the canton → 4 Bonambela (Akwa) Canton H.M. Dr Louis Din Dika Akwa King Akwa · Superior Chief Kingdom of the legendary King Dika Mpondo. 20 villages under the emblem of the Eagle. Mbela Mbengue and Mbela Jedu. The Royal Eagle Discover the canton → … and 9 more cantons, each with its own history, Superior Chief, and traditions. Discover the 13 cantons & their chiefs Traditional Governance The NGONDO 2026 Executive Bureau Appointed for a two-year term at the General Assembly of 7 March 2026 at the Sawa Palace of Culture, the Ngondo's executive bureau is drawn from the assembly of Superior Chiefs of the 13 Sawa cantons — safeguarding ritual continuity and the organisation of each edition. H.M. Mbodi Épée Gaston Executive President of NGONDO 2026 Superior Chief of Bassa du Wouri Canton. Leads the institution for the 2026 edition, held under the theme \"Anticipation and Vigilance\". Presidency H.M. Nabil Songue Madiba 1st Vice-President of NGONDO Superior Chief of Bakoko Wouri Canton. Member of the executive bureau appointed on 7 March 2026. 1st Vice-Presidency H.M. Essawe Njocke Maurice 2nd Vice-President of NGONDO Superior Chief of Bakoko-Moungo Canton. Member of the executive bureau appointed on 7 March 2026. 2nd Vice-Presidency Gobina Priso Charles Advisor Member of the NGONDO executive bureau, appointed at the General Assembly of 7 March 2026. Advisor Ngando Motassi Jean Pierre Deputy Treasurer Member of the NGONDO executive bureau, appointed at the General Assembly of 7 March 2026. Treasury Learn more about the Ngondo Sawa Tradition The Grand Pirogue Race A test of endurance on the Wouri — hand-carved giant pirogues, steered by dozens of paddlers to the rhythm of drums. The paddlers of Wouri Bosua are said to be in communion with the Miengu. Every canton fields its team in this competition that is far more than a sport: an affirmation of identity and a bond with the sacred river. Discover the race 300+ Years of Tradition 50,000+ Participants 13 Sawa Cantons UNESCO World Heritage Official Visuals Photo Gallery All photos Stay Informed NGONDO Newsletter Receive the official programme, caravan news and practical information for NGONDO 2026. Your email address Subscribe By subscribing, you agree to receive our updates. Unsubscribe at any time. "
+ },
+ "cantons_intro": {
+  "fr": {},
+  "en": {}
+ }
+}

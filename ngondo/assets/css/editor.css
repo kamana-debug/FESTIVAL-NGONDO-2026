@@ -1,0 +1,4 @@
+body { font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.65; color: #141a24; }
+h1, h2, h3, h4 { font-family: "Playfair Display", Georgia, serif; color: #0a2142; line-height: 1.2; }
+a { color: #1a4a8c; }
+blockquote { border-left: 4px solid #c9920a; background: #fbf1da; padding: 16px 22px; font-style: italic; }
