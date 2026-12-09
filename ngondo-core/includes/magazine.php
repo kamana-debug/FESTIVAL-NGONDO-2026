@@ -221,6 +221,20 @@ add_action(
 		if ( empty( $_GET['kalata'] ) ) { // phpcs:ignore
 			return;
 		}
+		/* Les robots d'aperçu (WhatsApp, Facebook…) reçoivent une carte d'aperçu, sans consommer le lien. */
+		$ua = isset( $_SERVER['HTTP_USER_AGENT'] ) ? (string) wp_unslash( $_SERVER['HTTP_USER_AGENT'] ) : ''; // phpcs:ignore
+		if ( preg_match( '/WhatsApp|facebookexternalhit|Facebot|TelegramBot|Twitterbot|Slackbot|LinkedInBot|Discordbot|SkypeUriPreview|Pinterest|vkShare|redditbot|Applebot/i', $ua ) ) {
+			$img = get_template_directory_uri() . '/assets/img/partage-ngondo-fr.jpg';
+			header( 'Content-Type: text/html; charset=utf-8' );
+			header( 'X-Robots-Tag: noindex' );
+			echo '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Kalat\'a Ngondo — votre exemplaire du magazine</title>';
+			echo '<meta property="og:type" content="website"><meta property="og:site_name" content="NGONDO">';
+			echo '<meta property="og:title" content="Kalat\'a Ngondo — votre exemplaire du magazine (PDF)">';
+			echo '<meta property="og:description" content="Lien personnel de téléchargement du magazine officiel du NGONDO 2026 « Epeñe ».">';
+			echo '<meta property="og:image" content="' . esc_url( $img ) . '"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">';
+			echo '<meta name="twitter:card" content="summary_large_image"></head><body></body></html>';
+			exit;
+		}
 		$token = preg_replace( '/[^A-Za-z0-9]/', '', wp_unslash( $_GET['kalata'] ) ); // phpcs:ignore
 		$data  = get_transient( 'ngd_magdl_' . $token );
 		$path  = ngondo_mag_pdf_path();

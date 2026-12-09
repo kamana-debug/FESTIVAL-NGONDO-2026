@@ -16,20 +16,37 @@ add_action( 'wp_head', function () {
 	$desc  = '';
 	$img   = '';
 	$url   = home_url( add_query_arg( array() ) );
-	if ( is_singular() ) {
+	$iw   = 0;
+	$ih   = 0;
+	$ialt = '';
+	if ( is_singular() && ! is_front_page() ) {
 		$p    = get_queried_object();
 		$desc = has_excerpt( $p ) ? get_the_excerpt( $p ) : wp_trim_words( wp_strip_all_tags( strip_shortcodes( $p->post_content ) ), 30, '…' );
-		$img  = get_the_post_thumbnail_url( $p, 'large' );
 		$url  = get_permalink( $p );
+		$tid  = (int) get_post_thumbnail_id( $p );
+		$slug = (string) $p->post_name;
+		/* La page du magazine utilise le visuel de partage (couverture en paysage). */
+		if ( $tid && ! in_array( $slug, array( 'magazine', 'magazine-en' ), true ) ) {
+			$src = wp_get_attachment_image_src( $tid, 'large' );
+			if ( $src ) {
+				list( $img, $iw, $ih ) = $src;
+				$ialt = get_post_meta( $tid, '_wp_attachment_image_alt', true );
+				$ialt = $ialt ? $ialt : wp_strip_all_tags( get_the_title( $p ) );
+			}
+		}
+	}
+	if ( ! $img ) {
+		/* Visuel de partage officiel 1200 × 630 (logo, magazine Kalat'a Ngondo). */
+		$img  = get_template_directory_uri() . '/assets/img/partage-ngondo-' . ( 'en' === ngondo_lang() ? 'en' : 'fr' ) . '.jpg';
+		$iw   = 1200;
+		$ih   = 630;
+		$ialt = ngondo_t( 'NGONDO, site officiel — magazine Kalat\'a Ngondo', 'NGONDO, official website — Kalat\'a Ngondo magazine' );
 	}
 	if ( ! $desc ) {
 		$desc = ngondo_t(
 			'Site officiel du NGONDO, fête traditionnelle et rituelle du peuple Sawa à Douala (Cameroun) : programme, cantons, actualités, Miss Ngondo, patrimoine.',
 			'Official website of the NGONDO, the traditional and ritual festival of the Sawa people in Douala (Cameroon): programme, cantons, news, Miss Ngondo, heritage.'
 		);
-	}
-	if ( ! $img ) {
-		$img = ngondo_opt( 'hero_image', '' );
 	}
 	echo '<meta name="description" content="' . esc_attr( wp_strip_all_tags( $desc ) ) . "\">\n";
 	echo '<meta property="og:type" content="' . ( is_singular( 'post' ) ? 'article' : 'website' ) . "\">\n";
@@ -38,10 +55,19 @@ add_action( 'wp_head', function () {
 	echo '<meta property="og:description" content="' . esc_attr( wp_strip_all_tags( $desc ) ) . "\">\n";
 	echo '<meta property="og:url" content="' . esc_url( $url ) . "\">\n";
 	echo '<meta property="og:locale" content="' . ( 'en' === ngondo_lang() ? 'en_GB' : 'fr_FR' ) . "\">\n";
-	if ( $img ) {
-		echo '<meta property="og:image" content="' . esc_url( $img ) . "\">\n";
+	echo '<meta property="og:image" content="' . esc_url( $img ) . "\">\n";
+	echo '<meta property="og:image:secure_url" content="' . esc_url( $img ) . "\">\n";
+	echo '<meta property="og:image:type" content="image/jpeg">' . "\n";
+	if ( $iw && $ih ) {
+		echo '<meta property="og:image:width" content="' . (int) $iw . "\">\n";
+		echo '<meta property="og:image:height" content="' . (int) $ih . "\">\n";
 	}
+	echo '<meta property="og:image:alt" content="' . esc_attr( $ialt ) . "\">\n";
+	echo '<link rel="image_src" href="' . esc_url( $img ) . "\">\n";
 	echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
+	echo '<meta name="twitter:title" content="' . esc_attr( $title ) . "\">\n";
+	echo '<meta name="twitter:description" content="' . esc_attr( wp_strip_all_tags( $desc ) ) . "\">\n";
+	echo '<meta name="twitter:image" content="' . esc_url( $img ) . "\">\n";
 
 	if ( is_singular( 'ngondo_event' ) ) {
 		$p    = get_queried_object();
