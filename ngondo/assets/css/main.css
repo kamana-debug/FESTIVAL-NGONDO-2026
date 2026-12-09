@@ -1285,3 +1285,43 @@ html.ngd-navopen .ngd-totop, html.ngd-noscroll .ngd-totop { display: none; }
 .ngd-btn--wa { margin-top: 10px; background: #25d366; color: #0b2e18 !important; border-radius: 999px; }
 @media (max-width: 860px) { .ngd-receive { grid-template-columns: 1fr; gap: 18px; } }
 .ngd-reader__page { height: min(74vh, 820px); }
+
+/* ===== v2.0 — Diaporama d'accueil « éditorial » : image entière et nette, texte sur son propre panneau ===== */
+.ngd-slide { animation: none !important; background: var(--k-ink) !important; text-shadow: none !important; }
+.ngd-slide::before { display: none !important; }
+.ngd-slide .ngd-fitlayer::after { display: none !important; }
+.ngd-slide .ngd-fitlayer__blur { filter: blur(24px) saturate(1.1) brightness(.62); }
+.ngd-slide .ngd-fitlayer__img { background-position: center !important; background-size: contain !important; transform: none !important; filter: none !important; }
+.ngd-slide__media { position: absolute; z-index: 1; }
+.ngd-slide__in { position: relative; z-index: 2; }
+.ngd-eyebrow { font-size: 11.5px !important; letter-spacing: .14em !important; padding: 7px 12px !important; background: rgba(255,255,255,.1) !important; border: 1px solid rgba(255,255,255,.18); backdrop-filter: none !important; color: var(--k-yellow) !important; line-height: 1.35; }
+.ngd-slide__title { font-size: clamp(26px, 2.6vw, 42px) !important; line-height: 1.12 !important; letter-spacing: -.015em !important; text-transform: none !important; margin: 14px 0 10px !important; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.ngd-slide.is-ad .ngd-slide__title { font-size: clamp(36px, 4vw, 60px) !important; text-transform: uppercase !important; -webkit-line-clamp: 3; }
+.ngd-slide__text { font-size: 16px !important; line-height: 1.6; color: #e3e8f3 !important; font-weight: 400 !important; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.ngd-slide .ngd-hero__script { font-size: clamp(24px, 2.4vw, 34px) !important; margin: 0 0 8px !important; }
+.ngd-slide .ngd-hero__actions { margin-top: 20px; }
+.ngd-slider__arrow { display: grid; place-items: center; }
+@media (min-width: 901px) {
+  .ngd-slider { min-height: clamp(480px, 62vh, 600px); }
+  .ngd-slide { display: block; }
+  .ngd-slide .ngd-fitlayer, .ngd-slide__media { top: 0; bottom: 0; right: 0; left: 42%; inset: 0 0 0 42%; }
+  .ngd-slide__in { position: absolute; top: 0; bottom: 0; left: 0; width: 42%; max-width: none; padding: 40px 36px 96px; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(180deg, #171b33 0%, #10132a 100%); border-right: 4px solid transparent; border-image: var(--k-grad) 1; }
+  .ngd-slide__in::before { content: ""; position: absolute; inset: 0; background: var(--k-pattern) 0 0 / 56px 56px; opacity: .045; pointer-events: none; }
+  .ngd-slider__nav { left: 36px; right: auto; width: calc(42% - 72px); bottom: 26px; }
+  .ngd-slide.is-ad .ngd-slide__in { max-width: none !important; }
+  .ngd-slide.is-ad .ngd-fitlayer__img { background-size: auto 86% !important; filter: drop-shadow(0 22px 36px rgba(0,0,0,.55)) !important; }
+}
+@media (max-width: 900px) {
+  .ngd-slider { min-height: calc(min(62vw, 420px) + 430px); }
+  .ngd-slide { display: block; }
+  .ngd-slide .ngd-fitlayer, .ngd-slide__media { top: 0; left: 0; right: 0; bottom: auto; inset: 0 0 auto 0; height: min(62vw, 420px); }
+  .ngd-slide__in { position: absolute; left: 0; right: 0; bottom: 0; top: min(62vw, 420px); max-width: none; padding: 18px 18px 84px; background: linear-gradient(180deg, #171b33 0%, #10132a 100%); border-top: 4px solid transparent; border-image: var(--k-grad) 1; display: flex; flex-direction: column; }
+  .ngd-slide__title { font-size: clamp(22px, 6vw, 30px) !important; -webkit-line-clamp: 3; margin: 10px 0 8px !important; }
+  .ngd-slide.is-ad .ngd-slide__title { font-size: clamp(30px, 9vw, 42px) !important; }
+  .ngd-slide__text { font-size: 15px !important; -webkit-line-clamp: 3; }
+  .ngd-slide .ngd-hero__actions { margin-top: auto; padding-top: 14px; }
+  .ngd-slide .ngd-btn--lg { padding: 12px 20px; font-size: 15px; }
+  .ngd-slider__nav { left: 18px; right: 18px; bottom: 18px; }
+  .ngd-slider__arrow { width: 40px; height: 40px; }
+  .ngd-slide.is-ad .ngd-fitlayer__img { background-size: auto 92% !important; }
+}

@@ -63,6 +63,7 @@ foreach ( $ala as $i => $p ) {
 		<div class="ngd-slider" data-ngd-slider>
 			<?php foreach ( $slides as $i => $sl ) : ?>
 				<article class="ngd-slide<?php echo 0 === $i ? ' is-active' : ''; ?><?php echo $sl['ad'] ? ' is-ad' : ''; ?>" role="group" aria-roledescription="slide" aria-label="<?php echo esc_attr( ( $i + 1 ) . ' / ' . count( $slides ) ); ?>" style="--img:url(<?php echo esc_url( $sl['img'] ); ?>)"<?php echo 0 === $i ? '' : ' aria-hidden="true"'; ?>>
+					<a class="ngd-slide__media" href="<?php echo esc_url( $sl['url'] ); ?>" tabindex="-1" aria-hidden="true"></a>
 					<div class="ngd-slide__in">
 						<span class="ngd-eyebrow"><?php echo esc_html( $sl['kicker'] ); ?></span>
 						<h2 class="ngd-slide__title"><?php echo $sl['ad'] ? '<span class="ngd-gradtext">' . esc_html( $sl['title'] ) . '</span>' : esc_html( $sl['title'] ); ?></h2>
