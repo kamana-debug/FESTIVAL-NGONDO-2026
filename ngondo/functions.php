@@ -452,7 +452,7 @@ add_filter(
 /** Barre de partage (titre propre, sans entités HTML). */
 function ngd_share_bar() {
 	$url   = get_permalink();
-	$title = html_entity_decode( wp_strip_all_tags( get_the_title() ), ENT_QUOTES, 'UTF-8' );
+	$title = html_entity_decode( html_entity_decode( wp_strip_all_tags( get_the_title() ), ENT_QUOTES, 'UTF-8' ), ENT_QUOTES, 'UTF-8' );
 	$u     = rawurlencode( $url );
 	$t     = rawurlencode( $title );
 	?>

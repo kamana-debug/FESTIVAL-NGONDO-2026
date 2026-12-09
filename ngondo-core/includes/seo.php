@@ -12,7 +12,7 @@ add_action( 'wp_head', function () {
 	if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) ) {
 		return;
 	}
-	$title = html_entity_decode( wp_get_document_title(), ENT_QUOTES, 'UTF-8' );
+	$title = html_entity_decode( html_entity_decode( wp_get_document_title(), ENT_QUOTES, 'UTF-8' ), ENT_QUOTES, 'UTF-8' );
 	$desc  = '';
 	$img   = '';
 	$url   = home_url( add_query_arg( array() ) );
