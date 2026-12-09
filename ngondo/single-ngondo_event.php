@@ -21,6 +21,7 @@ while ( have_posts() ) :
 	<div class="ngd-wrap ngd-section ngd-event-page">
 		<div class="ngd-prose">
 			<?php the_content(); ?>
+			<?php if ( ! is_front_page() ) { ngd_share_bar(); } ?>
 			<?php echo function_exists( 'ngondo_canton_chips' ) ? ngondo_canton_chips( $id ) : ''; // phpcs:ignore ?>
 		</div>
 		<aside class="ngd-event-card">

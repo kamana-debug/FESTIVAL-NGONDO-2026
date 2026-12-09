@@ -33,14 +33,7 @@ while ( have_posts() ) :
 			<?php the_content(); ?>
 		</div>
 		<footer class="ngd-wrap ngd-wrap--narrow ngd-article__foot">
-			<div class="ngd-share">
-				<span><?php echo esc_html( ngondo_t( 'Partager', 'Share' ) ); ?></span>
-				<?php $u = rawurlencode( get_permalink() ); $t = rawurlencode( get_the_title() ); ?>
-				<a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo esc_attr( $u ); ?>" target="_blank" rel="noopener">Facebook</a>
-				<a href="https://wa.me/?text=<?php echo esc_attr( $t . '%20' . $u ); ?>" target="_blank" rel="noopener">WhatsApp</a>
-				<a href="https://twitter.com/intent/tweet?url=<?php echo esc_attr( $u ); ?>&amp;text=<?php echo esc_attr( $t ); ?>" target="_blank" rel="noopener">X</a>
-				<a href="mailto:?subject=<?php echo esc_attr( $t ); ?>&amp;body=<?php echo esc_attr( $u ); ?>">E-mail</a>
-			</div>
+			<?php ngd_share_bar(); ?>
 		</footer>
 	</article>
 	<?php

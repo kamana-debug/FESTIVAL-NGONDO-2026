@@ -11,6 +11,7 @@ while ( have_posts() ) :
 	<div class="ngd-wrap ngd-section">
 		<div class="ngd-prose ngd-prose--page">
 			<?php the_content(); ?>
+			<?php if ( ! is_front_page() ) { ngd_share_bar(); } ?>
 		</div>
 	</div>
 	<?php

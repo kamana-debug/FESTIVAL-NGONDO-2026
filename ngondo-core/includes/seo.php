@@ -25,8 +25,7 @@ add_action( 'wp_head', function () {
 		$url  = get_permalink( $p );
 		$tid  = (int) get_post_thumbnail_id( $p );
 		$slug = (string) $p->post_name;
-		/* La page du magazine utilise le visuel de partage (couverture en paysage). */
-		if ( $tid && ! in_array( $slug, array( 'magazine', 'magazine-en' ), true ) ) {
+		if ( $tid ) {
 			$src = wp_get_attachment_image_src( $tid, 'large' );
 			if ( $src ) {
 				list( $img, $iw, $ih ) = $src;

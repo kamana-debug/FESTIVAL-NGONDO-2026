@@ -1467,3 +1467,13 @@ html.ngd-navopen .ngd-totop, html.ngd-noscroll .ngd-totop { display: none; }
 .ngd-prose .ngd-mag > .ngd-mag__cover, .ngd-prose .ngd-mag > .ngd-fitwrap, .ngd-prose .ngd-mag > p:first-child { grid-column: 1; grid-row: 1; }
 .ngd-prose .ngd-mag > .ngd-mag__body { grid-column: 2; grid-row: 1; }
 @media (max-width: 900px) { .ngd-prose .ngd-mag > .ngd-mag__body { grid-column: 1; grid-row: 2; } }
+
+/* ===== v2.3 — Barre de partage ===== */
+.ngd-share { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 34px 0 10px; padding-top: 18px; border-top: 1px solid #ece7dc; }
+.ngd-share__label { font: 800 12px/1 var(--ngd-sans); letter-spacing: .12em; text-transform: uppercase; color: #4a5266; margin-right: 6px; }
+.ngd-share__btn { display: inline-flex; align-items: center; padding: 9px 15px; border-radius: 999px; font-weight: 700; font-size: 14px; text-decoration: none !important; border: 0; cursor: pointer; color: #fff !important; background: var(--k-ink); }
+.ngd-share__btn.is-wa { background: #1fa855; } .ngd-share__btn.is-fb { background: #1877f2; } .ngd-share__btn.is-x { background: #111; } .ngd-share__btn.is-li { background: #0a66c2; }
+.ngd-share__btn.is-mail, .ngd-share__btn.is-copy { background: #eef1f7; color: var(--k-ink) !important; }
+.ngd-share__btn.is-done { background: #12703a; color: #fff !important; }
+.ngd-share__btn:hover { filter: brightness(1.1); }
+.ngd-prose .ngd-share { width: auto; }

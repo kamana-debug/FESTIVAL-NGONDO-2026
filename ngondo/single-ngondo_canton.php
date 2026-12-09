@@ -24,6 +24,7 @@ while ( have_posts() ) :
 	<div class="ngd-wrap ngd-section ngd-canton-page">
 		<div class="ngd-canton-page__main ngd-prose">
 			<?php the_content(); ?>
+			<?php if ( ! is_front_page() ) { ngd_share_bar(); } ?>
 		</div>
 		<aside class="ngd-canton-page__side">
 			<div class="ngd-chief">

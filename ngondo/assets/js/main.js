@@ -180,6 +180,16 @@
   window.addEventListener('load', function () { fitAll(); });
   window.ngdFit = fitAll;
 
+  /* Partage : copier le lien. */
+  document.querySelectorAll('.ngd-share .is-copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var box = b.closest('.ngd-share');
+      var url = box.getAttribute('data-share-url') || location.href;
+      var done = function () { var t = b.textContent; b.textContent = b.getAttribute('data-copied'); b.classList.add('is-done'); setTimeout(function () { b.textContent = t; b.classList.remove('is-done'); }, 2200); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(url).then(done, done); } else { var i = document.createElement('input'); i.value = url; document.body.appendChild(i); i.select(); try { document.execCommand('copy'); } catch (e) {} i.remove(); done(); }
+    });
+  });
+
   /* Bouton « haut de page ». */
   var top = document.querySelector('.ngd-totop');
   if (top) {

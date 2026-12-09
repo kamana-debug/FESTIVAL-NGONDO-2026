@@ -447,3 +447,23 @@ add_filter(
 	},
 	99
 );
+
+
+/** Barre de partage (titre propre, sans entités HTML). */
+function ngd_share_bar() {
+	$url   = get_permalink();
+	$title = html_entity_decode( wp_strip_all_tags( get_the_title() ), ENT_QUOTES, 'UTF-8' );
+	$u     = rawurlencode( $url );
+	$t     = rawurlencode( $title );
+	?>
+	<div class="ngd-share" data-share-title="<?php echo esc_attr( $title ); ?>" data-share-url="<?php echo esc_url( $url ); ?>">
+		<span class="ngd-share__label"><?php echo esc_html( ngondo_t( 'Partager', 'Share' ) ); ?></span>
+		<a class="ngd-share__btn is-wa" href="https://wa.me/?text=<?php echo esc_attr( $t . '%0A' . $u ); ?>" target="_blank" rel="noopener">WhatsApp</a>
+		<a class="ngd-share__btn is-fb" href="https://www.facebook.com/sharer/sharer.php?u=<?php echo esc_attr( $u ); ?>" target="_blank" rel="noopener">Facebook</a>
+		<a class="ngd-share__btn is-x" href="https://twitter.com/intent/tweet?url=<?php echo esc_attr( $u ); ?>&amp;text=<?php echo esc_attr( $t ); ?>" target="_blank" rel="noopener">X</a>
+		<a class="ngd-share__btn is-li" href="https://www.linkedin.com/sharing/share-offsite/?url=<?php echo esc_attr( $u ); ?>" target="_blank" rel="noopener">LinkedIn</a>
+		<a class="ngd-share__btn is-mail" href="mailto:?subject=<?php echo esc_attr( $t ); ?>&amp;body=<?php echo esc_attr( $u ); ?>"><?php echo esc_html( ngondo_t( 'E-mail', 'Email' ) ); ?></a>
+		<button type="button" class="ngd-share__btn is-copy" data-copied="<?php echo esc_attr( ngondo_t( 'Lien copié', 'Link copied' ) ); ?>"><?php echo esc_html( ngondo_t( 'Copier le lien', 'Copy link' ) ); ?></button>
+	</div>
+	<?php
+}
