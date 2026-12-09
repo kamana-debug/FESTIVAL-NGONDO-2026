@@ -1325,3 +1325,12 @@ html.ngd-navopen .ngd-totop, html.ngd-noscroll .ngd-totop { display: none; }
   .ngd-slider__arrow { width: 40px; height: 40px; }
   .ngd-slide.is-ad .ngd-fitlayer__img { background-size: auto 92% !important; }
 }
+.ngd-slide__in > * { flex-shrink: 0; }
+@media (min-width: 901px) {
+  .ngd-slide__in { width: 44%; padding: 36px 34px 92px; }
+  .ngd-slide .ngd-fitlayer, .ngd-slide__media { inset: 0 0 0 44%; }
+  .ngd-slider__nav { left: 34px; width: calc(44% - 68px); }
+  .ngd-slide__title { font-size: clamp(24px, 2.1vw, 36px) !important; -webkit-line-clamp: 3; }
+  .ngd-slide.is-ad .ngd-slide__title { font-size: clamp(34px, 3.4vw, 54px) !important; }
+  .ngd-slide__text { -webkit-line-clamp: 3; font-size: 15.5px !important; }
+}
