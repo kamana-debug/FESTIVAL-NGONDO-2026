@@ -41,7 +41,14 @@
 	</div>
 	<nav class="ngd-nav" id="ngd-nav" aria-label="<?php echo esc_attr( ngondo_t( 'Navigation principale', 'Main navigation' ) ); ?>">
 		<div class="ngd-wrap">
-			<div class="ngd-nav__lang"><?php ngd_lang_switcher( 'menu' ); ?></div>
+			<div class="ngd-nav__lang">
+				<?php ngd_lang_switcher( 'menu' ); ?>
+				<form class="ngd-nav__search" role="search" method="get" action="<?php echo esc_url( ngd_home_url() ); ?>">
+					<label class="screen-reader-text" for="ngd-nav-s"><?php echo esc_html( ngondo_t( 'Rechercher sur le site', 'Search the site' ) ); ?></label>
+					<input id="ngd-nav-s" type="search" name="s" placeholder="<?php echo esc_attr( ngondo_t( 'Rechercher sur le site…', 'Search the site…' ) ); ?>">
+					<button type="submit" aria-label="<?php echo esc_attr( ngondo_t( 'Rechercher', 'Search' ) ); ?>"><?php echo ngd_icon( 'search', 20 ); // phpcs:ignore ?></button>
+				</form>
+			</div>
 			<?php
 			wp_nav_menu(
 				array(

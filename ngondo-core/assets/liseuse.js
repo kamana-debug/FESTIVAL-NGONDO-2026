@@ -32,35 +32,90 @@
       i.className = 'ngd-reader__page';
       return i;
     }
-    function render(dir) {
-      var list = pagesFor(page);
-      var spreadEl = document.createElement('div');
-      spreadEl.className = 'ngd-reader__spread' + (list.length === 1 ? ' is-single' : '') + (dir ? ' is-turn-' + dir : '');
-      list.forEach(function (n) { spreadEl.appendChild(img(n)); });
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function spreadEl(list) {
+      var el = document.createElement('div');
+      el.className = 'ngd-reader__spread' + (list.length === 1 ? ' is-single' : '');
+      list.forEach(function (n) { el.appendChild(n ? img(n) : blank()); });
       var shield = document.createElement('div');
       shield.className = 'ngd-reader__shield';
-      spreadEl.appendChild(shield);
-      book.innerHTML = '';
-      book.appendChild(spreadEl);
+      el.appendChild(shield);
+      return el;
+    }
+    function blank() { var b = document.createElement('div'); b.className = 'ngd-reader__page ngd-reader__blank'; return b; }
+    function face(n, cls) {
+      var f = document.createElement('div');
+      f.className = 'ngd-reader__face ' + cls;
+      if (n) { f.appendChild(img(n)); } else { f.classList.add('is-paper'); }
+      var sh = document.createElement('span'); sh.className = 'ngd-reader__shade'; f.appendChild(sh);
+      return f;
+    }
+    function updateUi(list) {
       var shown = list.length > 1 ? list[0] + '–' + list[1] : String(list[0]);
       book.setAttribute('aria-label', (T.page || 'Page') + ' ' + shown + ' ' + (T.of || '/') + ' ' + total);
       input.value = list[0];
       range.value = list[0];
       root.querySelector('.ngd-reader__prev').disabled = list[0] <= 1;
       root.querySelector('.ngd-reader__next').disabled = list[list.length - 1] >= total;
-      /* Préchargement des pages voisines. */
       [list[0] - 2, list[0] - 1, list[list.length - 1] + 1, list[list.length - 1] + 2].forEach(function (n) { if (n >= 1 && n <= total) { var x = new Image(); x.src = src(n); } });
       if (!thumbs.hidden) markThumb();
       try { history.replaceState(null, '', '#page-' + list[0]); } catch (e) {}
     }
+    function render() {
+      var list = pagesFor(page);
+      book.innerHTML = '';
+      book.appendChild(spreadEl(list));
+      updateUi(list);
+    }
+    /* Animation « page tournée à la main » : une feuille pivote autour de la reliure. */
+    function turn(oldList, newList, dir, done) {
+      var both2 = oldList.length === 2 && newList.length === 2;
+      var both1 = oldList.length === 1 && newList.length === 1;
+      if (reduce || !(both2 || both1)) {
+        render();
+        var sp = book.firstChild; sp.classList.add('is-fade');
+        return done();
+      }
+      var base, leaf;
+      if (both2 && dir === 'next') {
+        base = spreadEl([oldList[0], newList[1]]);
+        leaf = { side: 'right', front: oldList[1], back: newList[0] };
+      } else if (both2) {
+        base = spreadEl([newList[0], oldList[1]]);
+        leaf = { side: 'left', front: oldList[0], back: newList[1] };
+      } else if (dir === 'next') {
+        base = spreadEl([newList[0]]);
+        leaf = { side: 'single-next', front: oldList[0], back: 0 };
+      } else {
+        base = spreadEl([oldList[0]]);
+        leaf = { side: 'single-prev', front: newList[0], back: 0 };
+      }
+      var l = document.createElement('div');
+      l.className = 'ngd-reader__leaf is-' + leaf.side;
+      l.appendChild(face(leaf.front, 'is-front'));
+      l.appendChild(face(leaf.back, 'is-back'));
+      base.appendChild(l);
+      book.innerHTML = '';
+      book.appendChild(base);
+      updateUi(newList);
+      /* Forcer le calcul avant de lancer la rotation. */
+      void l.offsetWidth;
+      l.classList.add('is-turning');
+      var finished = false;
+      var end = function () { if (finished) return; finished = true; render(); done(); };
+      l.addEventListener('animationend', end);
+      setTimeout(end, 1000);
+    }
     function go(p, dir) {
       if (busy) return;
       p = Math.max(1, Math.min(total, p));
-      if (pagesFor(p)[0] === pagesFor(page)[0]) { page = p; return; }
+      var oldList = pagesFor(page);
+      var newList = pagesFor(p);
+      if (newList[0] === oldList[0]) { page = p; return; }
       page = p;
+      if (!dir) { render(); return; }
       busy = true;
-      render(dir);
-      setTimeout(function () { busy = false; }, 260);
+      turn(oldList, newList, dir, function () { busy = false; });
     }
     function next() { var l = pagesFor(page); go(l[l.length - 1] + 1, 'next'); }
     function prev() { var l = pagesFor(page); go(l[0] - 1 < 1 ? 1 : (spread() && l[0] - 2 >= 2 ? l[0] - 2 : l[0] - 1), 'prev'); }
@@ -99,7 +154,7 @@
       }
     });
     document.addEventListener('fullscreenchange', function () { root.classList.toggle('is-full', document.fullscreenElement === root); render(); });
-    input.addEventListener('change', function () { go(parseInt(input.value, 10) || 1); });
+    input.addEventListener('change', function () { var v = parseInt(input.value, 10) || 1; go(v, v > page ? 'next' : 'prev'); });
     range.addEventListener('input', function () { go(parseInt(range.value, 10) || 1); });
     document.addEventListener('keydown', function (e) {
       if (/INPUT|TEXTAREA|SELECT/.test((e.target.tagName || ''))) return;

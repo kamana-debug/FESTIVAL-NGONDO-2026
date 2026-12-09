@@ -141,7 +141,8 @@
   var IMG_FIT = '.ngd-card__media img, .ngd-editorial__photo img, .ngd-canton-mini__img img, .ngd-canton__img img, .ngd-chief img, .ngd-mosaic img, .ngd-gallery img, .gallery img, .ngd-cand__photo img, .ngd-article__cover img, .ngd-landing__media img, .ngd-parcours__img img, .ngd-galerie__item img, .ngd-step img, .ngd-mx-hero__main img, .ngd-mx-thumb img, .ngd-mx-card__media img:first-child, .ngd-mx-step__img img, .ngd-mag__cover';
   var BG_FIT = '.ngd-hero, .ngd-phero.has-image, .ngd-slide, .ngd-banner, .ngd-tile, .ngd-dos__img, .ngd-chef__img, .ngd-mega__img, .ngd-event__img, .ngd-tl__img, .ngd-heritage__item, .ngd-quick__item.is-photo';
   function urlOf(el) {
-    var m = /url\(["']?([^"')]+)["']?\)/.exec(getComputedStyle(el).backgroundImage || '');
+    var src = (getComputedStyle(el).backgroundImage || '') + ' ' + (el.style.getPropertyValue('--img') || '');
+    var m = /url\(["']?([^"')]+)["']?\)/.exec(src);
     return m ? m[1] : '';
   }
   function layer(el, url, blurOnly) {
