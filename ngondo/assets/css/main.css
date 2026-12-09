@@ -1463,3 +1463,7 @@ html.ngd-navopen .ngd-totop, html.ngd-noscroll .ngd-totop { display: none; }
   .ngd-prose .ngd-mag__toc { grid-template-columns: 1fr; }
   .ngd-mag__btns .ngd-btn { white-space: normal; width: 100%; justify-content: center; }
 }
+.ngd-mag > p:empty, .ngd-mag > br { display: none; }
+.ngd-prose .ngd-mag > .ngd-mag__cover, .ngd-prose .ngd-mag > .ngd-fitwrap, .ngd-prose .ngd-mag > p:first-child { grid-column: 1; grid-row: 1; }
+.ngd-prose .ngd-mag > .ngd-mag__body { grid-column: 2; grid-row: 1; }
+@media (max-width: 900px) { .ngd-prose .ngd-mag > .ngd-mag__body { grid-column: 1; grid-row: 2; } }
