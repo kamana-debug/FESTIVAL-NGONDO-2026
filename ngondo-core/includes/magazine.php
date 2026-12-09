@@ -52,8 +52,20 @@ add_shortcode(
 			'of'    => ngondo_t( 'sur', 'of' ),
 			'go'    => ngondo_t( 'Aller à la page', 'Go to page' ),
 		);
+		$people = array(
+			array( 'Pamphile Yobè', ngondo_t( 'Rédaction', 'Editorial' ), ngondo_t( 'Auteur de « Sous le signe de l\'Éveil » ; président de la commission des rites et traditions du NGONDO', 'Author of “Under the sign of Awakening”; chair of the NGONDO rites and traditions commission' ) ),
+			array( 'Michèle Esso', ngondo_t( 'Rédaction et photographie', 'Editorial and photography' ), '' ),
+			array( 'Hervé Moukouri', ngondo_t( 'Rédaction', 'Editorial' ), '' ),
+			array( 'Alex Onomo', ngondo_t( 'Mise en page et infographie', 'Layout and graphics' ), '' ),
+		);
+		$photos = array( 'Junior Ekotto', 'Victor Zébazé', 'Prince Elonlogue', 'Michèle Esso' );
+		$ini    = function ( $n ) {
+			$p = preg_split( '/\s+/', remove_accents( $n ) );
+			return strtoupper( substr( $p[0], 0, 1 ) . substr( end( $p ), 0, 1 ) );
+		};
 		ob_start();
 		?>
+		<div class="ngd-readwrap">
 		<div class="ngd-reader" id="lire" data-base="<?php echo esc_url( $base ); ?>" data-pages="<?php echo (int) NGONDO_MAG_PAGES; ?>" data-i18n="<?php echo esc_attr( wp_json_encode( $t ) ); ?>" oncontextmenu="return false">
 			<div class="ngd-reader__bar">
 				<div class="ngd-reader__title"><strong>Kalat'a Ngondo</strong> <span>« Epeñe » · <?php echo esc_html( ngondo_t( 'décembre 2026', 'December 2026' ) ); ?></span></div>
@@ -73,6 +85,25 @@ add_shortcode(
 			<input class="ngd-reader__range" type="range" min="1" max="<?php echo (int) NGONDO_MAG_PAGES; ?>" value="1" aria-label="<?php echo esc_attr( $t['go'] ); ?>">
 			<div class="ngd-reader__thumbs" hidden></div>
 			<p class="ngd-reader__note"><?php echo esc_html( ngondo_t( 'Lecture en ligne uniquement. Pour recevoir le PDF, utilisez le formulaire ci-dessous.', 'Online reading only. To receive the PDF, use the form below.' ) ); ?></p>
+		</div>
+		<aside class="ngd-masthead" aria-label="<?php echo esc_attr( ngondo_t( 'La rédaction du magazine', 'The magazine team' ) ); ?>">
+			<p class="ngd-masthead__kicker"><?php echo esc_html( ngondo_t( 'Ils ont fait ce numéro', 'The team behind this issue' ) ); ?></p>
+			<h2 class="ngd-masthead__title"><?php echo esc_html( ngondo_t( 'La rédaction', 'The editorial team' ) ); ?></h2>
+			<p class="ngd-masthead__issue">Kalat'a Ngondo · « Epeñe » · <?php echo esc_html( ngondo_t( 'décembre 2026 · 134 pages', 'December 2026 · 134 pages' ) ); ?></p>
+			<ul class="ngd-masthead__people">
+				<?php foreach ( $people as $pp ) : ?>
+					<li><span class="ngd-masthead__av" aria-hidden="true"><?php echo esc_html( $ini( $pp[0] ) ); ?></span><span><strong><?php echo esc_html( $pp[0] ); ?></strong><small><?php echo esc_html( $pp[1] ); ?></small><?php if ( $pp[2] ) : ?><em><?php echo esc_html( $pp[2] ); ?></em><?php endif; ?></span></li>
+				<?php endforeach; ?>
+			</ul>
+			<h3 class="ngd-masthead__sub"><?php echo esc_html( ngondo_t( 'Crédits photos', 'Photo credits' ) ); ?></h3>
+			<p class="ngd-masthead__chips"><?php foreach ( $photos as $ph ) : ?><span><?php echo esc_html( $ph ); ?></span><?php endforeach; ?></p>
+			<h3 class="ngd-masthead__sub"><?php echo esc_html( ngondo_t( 'Avec les mots de', 'With messages from' ) ); ?></h3>
+			<ul class="ngd-masthead__words">
+				<li><strong>S.M. Gaston Mbodi Épée</strong><small><?php echo esc_html( ngondo_t( 'Président en exercice du NGONDO', 'Acting President of the NGONDO' ) ); ?></small></li>
+				<li><strong>Dr Roger Mbassa Ndiné</strong><small><?php echo esc_html( ngondo_t( 'Maire de la ville de Douala', 'Mayor of the City of Douala' ) ); ?></small></li>
+			</ul>
+			<a class="ngd-btn ngd-btn--orange ngd-masthead__cta" href="#recevoir"><?php echo esc_html( ngondo_t( 'Recevoir le PDF', 'Get the PDF' ) ); ?></a>
+		</aside>
 		</div>
 		<?php
 		return ob_get_clean();

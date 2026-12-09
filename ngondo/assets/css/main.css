@@ -1420,3 +1420,46 @@ html.ngd-navopen .ngd-totop, html.ngd-noscroll .ngd-totop { display: none; }
   .ngd-header__in { padding-top: 8px; padding-bottom: 8px; }
 }
 @media (max-width: 360px) { .ngd-brand__name { font-size: 18px !important; } .ngd-header .ngd-lang--header a { padding: 7px 7px; } }
+
+/* ===== v2.2 — Page du magazine : liseuse + rédaction, présentation en deux colonnes ===== */
+.ngd-prose .ngd-readwrap { width: min(1320px, calc(100vw - 32px)); margin-left: calc(50% - min(660px, calc(50vw - 16px))); margin-bottom: 44px; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 22px; align-items: start; }
+.ngd-prose .ngd-readwrap .ngd-reader { width: auto; margin: 0; }
+.ngd-masthead { position: sticky; top: 150px; background: #fff; border-radius: 18px; padding: 24px 22px; box-shadow: 0 16px 40px rgba(10,14,30,.1); border: 1px solid #ece7dc; border-top: 6px solid transparent; border-image: var(--k-grad) 1; }
+.ngd-masthead__kicker { margin: 0 0 4px !important; font: 800 11.5px/1.2 var(--ngd-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--k-orange-ink); }
+.ngd-prose .ngd-masthead__title { margin: 0 0 4px !important; font-size: 26px !important; }
+.ngd-masthead__issue { margin: 0 0 16px !important; font-size: 13.5px !important; color: #4a5266 !important; }
+.ngd-masthead ul { list-style: none !important; padding: 0 !important; margin: 0 0 16px !important; display: grid; gap: 12px; }
+.ngd-masthead__people li { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: start; margin: 0 !important; }
+.ngd-masthead__av { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--k-ink); color: var(--k-yellow); font: 800 15px var(--ngd-serif); box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--k-amber); }
+.ngd-masthead strong { display: block; font: 700 16px/1.25 var(--ngd-serif); color: var(--k-ink); }
+.ngd-masthead small { display: block; font-size: 13px; color: var(--k-orange-ink); font-weight: 600; }
+.ngd-masthead em { display: block; font-style: normal; font-size: 12.5px; line-height: 1.45; color: #4a5266; margin-top: 3px; }
+.ngd-prose .ngd-masthead__sub { margin: 4px 0 8px !important; font-size: 14px !important; text-transform: uppercase; letter-spacing: .08em; color: var(--k-ink); border-top: 1px solid #ece7dc; padding-top: 14px; }
+.ngd-masthead__chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px !important; }
+.ngd-masthead__chips span { background: #f2efe7; border-radius: 999px; padding: 5px 11px; font-size: 13px; font-weight: 600; color: #2b3246; }
+.ngd-masthead__words small { color: #4a5266; font-weight: 500; }
+.ngd-masthead__cta { width: 100%; justify-content: center; margin-top: 4px; }
+.ngd-reader:fullscreen + .ngd-masthead, .ngd-reader.is-full + .ngd-masthead { display: none; }
+@media (max-width: 1100px) {
+  .ngd-prose .ngd-readwrap { grid-template-columns: 1fr; }
+  .ngd-masthead { position: static; }
+  .ngd-masthead__people { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+}
+/* Présentation du magazine (sous la liseuse) */
+.ngd-prose .ngd-mag { width: min(1240px, calc(100vw - 32px)); margin-left: calc(50% - min(620px, calc(50vw - 16px))); display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 44px; align-items: start; background: #fff; border-radius: 18px; padding: clamp(22px, 3.5vw, 44px); box-shadow: 0 16px 40px rgba(10,14,30,.08); border: 1px solid #ece7dc; margin-bottom: 44px; }
+.ngd-prose .ngd-mag__cover { width: 100%; border-radius: 6px !important; box-shadow: 0 24px 50px rgba(10,14,30,.28); transform: rotate(-2deg); position: sticky; top: 150px; margin: 0 !important; }
+.ngd-mag__body > p:not(.ngd-mag__btns) { font-size: 18px; line-height: 1.7; max-width: 820px; }
+.ngd-mag__btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 18px !important; }
+.ngd-mag__btns .ngd-btn { white-space: nowrap; }
+.ngd-prose .ngd-mag h3 { font-size: 24px !important; margin: 26px 0 14px !important; }
+.ngd-prose .ngd-mag__toc { list-style: none !important; padding: 0 !important; margin: 0 0 20px !important; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; counter-reset: toc; }
+.ngd-prose .ngd-mag__toc li { counter-increment: toc; margin: 0 !important; background: #faf8f3; border: 1px solid #ece7dc; border-radius: 14px; padding: 16px 16px 16px 58px; position: relative; font-size: 15.5px; line-height: 1.55; }
+.ngd-prose .ngd-mag__toc li::before { content: counter(toc, decimal-leading-zero); position: absolute; left: 16px; top: 14px; font: 800 20px var(--ngd-serif); color: var(--k-orange-ink); }
+.ngd-prose .ngd-mag__toc li strong { display: block; color: var(--k-ink); font-size: 16.5px; margin-bottom: 2px; }
+.ngd-mag .ngd-sources { border-top: 1px solid #ece7dc; padding-top: 12px; }
+@media (max-width: 900px) {
+  .ngd-prose .ngd-mag { grid-template-columns: 1fr; gap: 22px; }
+  .ngd-prose .ngd-mag__cover { position: static; width: 60%; margin: 0 auto !important; }
+  .ngd-prose .ngd-mag__toc { grid-template-columns: 1fr; }
+  .ngd-mag__btns .ngd-btn { white-space: normal; width: 100%; justify-content: center; }
+}
