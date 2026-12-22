@@ -2,7 +2,7 @@
 /**
  * Plugin Name: NGONDO Core
  * Description: Fonctions du site officiel du NGONDO : cantons, programme, vote Miss Ngondo gratuit, newsletter, contact, fenêtre d'accueil et sécurité.
- * Version: 1.8.0
+ * Version: 1.9.0
  * Author: NGONDO — webmaster
  * Text Domain: ngondo-core
  * Requires PHP: 7.4
@@ -30,6 +30,7 @@ require_once NGONDO_CORE_DIR . 'includes/cookies.php';
 require_once NGONDO_CORE_DIR . 'includes/videos.php';
 require_once NGONDO_CORE_DIR . 'includes/miss.php';
 require_once NGONDO_CORE_DIR . 'includes/magazine.php';
+require_once NGONDO_CORE_DIR . 'includes/presse.php';
 
 register_activation_hook( __FILE__, 'ngondo_core_activate' );
 function ngondo_core_activate() {

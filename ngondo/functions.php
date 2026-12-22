@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NGD_THEME_VERSION', '1.6.0' );
+define( 'NGD_THEME_VERSION', '1.7.0' );
 
 /* Si l'extension NGONDO Core est absente, fonctions de secours. */
 if ( ! function_exists( 'ngondo_t' ) ) {

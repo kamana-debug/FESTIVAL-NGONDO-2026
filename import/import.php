@@ -802,6 +802,20 @@ $pages = array(
 		),
 		$IMG['foule'],
 	),
+	'revue-de-presse'  => array(
+		array( 'Revue de presse', 'Press review' ),
+		array( 'revue-de-presse', 'press-review' ),
+		array( 'Chaque semaine, ce que la presse, la télévision et les réseaux disent du NGONDO et de la culture Sawa.', 'Every week, what the press, television and social media say about the NGONDO and Sawa culture.' ),
+		array( '[ngondo_revue_presse]', '[ngondo_revue_presse]' ),
+		$IMG['foule'],
+	),
+	'espace-presse'    => array(
+		array( 'Espace presse', 'Press room' ),
+		array( 'espace-presse', 'press-room' ),
+		array( 'Fiche d\'identité, communiqués, logo et photos à l\'usage des journalistes.', 'Fact sheet, press releases, logo and photos for journalists.' ),
+		array( '[ngondo_espace_presse]', '[ngondo_espace_presse]' ),
+		$IMG['danses'],
+	),
 	'infos-pratiques'  => array(
 		array( 'Infos pratiques & tourisme', 'Visitor information' ),
 		array( 'infos-pratiques', 'visitor-information' ),
@@ -861,7 +875,7 @@ $pages['patrimoine'][3][1] .= "\n\n" . ngdm_dossier( 'en' );
 if ( ! empty( $GLOBALS['NGDM_IMG']['dossier'] ) ) {
 	$pages['patrimoine'][4] = $GLOBALS['NGDM_IMG']['dossier'];
 }
-ngdmi_free_page_slugs( array_merge( array_keys( $pages ), array( 'miss-ngondo', 'magazine', 'cantons', 'programme', 'contact', 'mediatheque' ) ) );
+ngdmi_free_page_slugs( array_merge( array_keys( $pages ), array( 'miss-ngondo', 'magazine', 'revue-de-presse', 'espace-presse', 'cantons', 'programme', 'contact', 'mediatheque' ) ) );
 foreach ( $pages as $key => $pg ) {
 	list( $titles, $slugs, $excerpts, $contents, $thumb ) = $pg;
 	$ids = array();
@@ -989,6 +1003,7 @@ foreach ( array( 'fr', 'en' ) as $lang ) {
 				$im( ngdi_pi( $PAGE['infos-pratiques'][ $lang ], $fr ? 'Venir au NGONDO' : 'Getting there' ), $sc( 'pirogues', 2 ), $fr ? 'Accès, sécurité, hébergement' : 'Access, safety, lodging' ),
 			) ),
 			array( ngdi_pi( $PAGE['actualites'][ $lang ] ), array(
+				$im( ngdi_pi( $PAGE['revue-de-presse'][ $lang ], $fr ? 'Revue de presse' : 'Press review' ), $sc( 'carnaval', 2 ), $fr ? 'Chaque semaine, vu par les médias' : 'Every week, in the media' ),
 				$im( $cat( 'communiques' ), $sc( 'chefs', 6 ), $fr ? 'La parole officielle' : 'Official statements' ),
 				$im( $cat( 'chefs' ), (int) ( $GLOBALS['NGDM_IMG']['sacre'] ?? 0 ), $fr ? 'Les chefs de canton' : 'The canton chiefs' ),
 				$im( $cat( 'caravanes' ), $sc( 'carnaval', 6 ), $fr ? 'Les escales dans les cantons' : 'Stops in the cantons' ),
@@ -1013,6 +1028,7 @@ foreach ( array( 'fr', 'en' ) as $lang ) {
 		'Pied de page ' . strtoupper( $lang ),
 		array(
 			array( ngdi_pi( $PAGE['contact'][ $lang ] ) ),
+			array( ngdi_pi( $PAGE['espace-presse'][ $lang ] ) ),
 			array( ngdi_pi( $PAGE['mentions-legales'][ $lang ] ) ),
 			array( ngdi_pi( $PAGE['confidentialite'][ $lang ] ) ),
 		)
@@ -1129,6 +1145,12 @@ $s['videos'] = implode(
 $s['contact_phone'] = '';
 $s['public_email']  = $public_mail;
 update_option( 'ngondo_settings', $s );
+
+/* Revue de presse : fiches, revues de la semaine et dossiers. */
+if ( function_exists( 'ngondo_presse_apply' ) && is_file( __DIR__ . '/presse.json' ) ) {
+	$rp = ngondo_presse_apply( json_decode( file_get_contents( __DIR__ . '/presse.json' ), true ) );
+	WP_CLI::log( 'Revue de presse : ' . ( is_wp_error( $rp ) ? $rp->get_error_message() : $rp['items'] . ' fiches, ' . $rp['articles'] . ' articles' ) );
+}
 
 flush_rewrite_rules( true );
 WP_CLI::success( 'Import NGONDO terminé.' );
